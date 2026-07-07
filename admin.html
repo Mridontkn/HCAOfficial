@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>HCA — Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#0A0E27;--navy-mid:#0F1535;--navy-light:#1A1F3A;--text:#FFFFFF;--text-muted:#A0AEC0;--text-dim:#718096;--border:rgba(255,255,255,0.08);--border-light:rgba(255,255,255,0.12);--card:rgba(255,255,255,0.03);--card-hover:rgba(255,255,255,0.06);--accent:#00D9FF;--danger:#E74C3C;--good:#2ECC71;--font-display:'Montserrat',sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--navy);color:var(--text);font-family:var(--font-display);font-size:14px;line-height:1.5;min-height:100vh;}
+a{color:inherit;}
+header{position:sticky;top:0;z-index:10;background:rgba(15,15,15,0.97);border-bottom:1px solid var(--border-light);backdrop-filter:blur(12px);display:flex;align-items:center;padding:0 1.5rem;height:60px;gap:1rem;}
+.logo{font-size:1.3rem;font-weight:900;letter-spacing:0.08em;text-transform:uppercase;}
+.logo span{color:var(--accent);}
+header .sub{color:var(--text-dim);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;}
+header .right{margin-left:auto;display:flex;align-items:center;gap:1rem;}
+.who{font-size:0.78rem;color:var(--text-muted);}
+.who strong{color:var(--text);}
+main{max-width:1100px;margin:0 auto;padding:2rem 1.5rem 4rem;}
+.hidden{display:none !important;}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.75rem;margin-bottom:1.5rem;}
+.card h2{font-size:1rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:0.25rem;}
+.card .desc{color:var(--text-dim);font-size:0.8rem;margin-bottom:1.25rem;}
+
+label{display:block;font-size:0.68rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-dim);margin-bottom:6px;}
+input,select{width:100%;background:var(--navy-mid);border:1px solid var(--border-light);border-radius:6px;color:var(--text);padding:9px 11px;font-size:0.85rem;font-family:inherit;}
+input:focus,select:focus{outline:none;border-color:var(--accent);}
+.field{margin-bottom:14px;}
+.row{display:flex;gap:12px;flex-wrap:wrap;}
+.row .field{flex:1;min-width:120px;}
+
+button{font-family:inherit;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;font-size:0.72rem;border:none;border-radius:7px;padding:11px 22px;cursor:pointer;transition:all .15s;}
+.btn-primary{background:linear-gradient(135deg,#00D9FF 0%,#00A8CC 100%);color:#000;}
+.btn-primary:hover{transform:translateY(-1px);}
+.btn-ghost{background:rgba(255,255,255,0.06);color:var(--text);border:1px solid var(--border-light);}
+.btn-ghost:hover{background:rgba(255,255,255,0.1);}
+.btn-danger{background:rgba(231,76,60,0.15);color:#ff8a7a;border:1px solid rgba(231,76,60,0.4);}
+.btn-danger:hover{background:rgba(231,76,60,0.25);}
+button:disabled{opacity:0.5;cursor:not-allowed;}
+
+.msg{font-size:0.8rem;padding:9px 12px;border-radius:6px;margin-bottom:14px;}
+.msg.err{background:rgba(231,76,60,0.12);color:#ff8a7a;border:1px solid rgba(231,76,60,0.3);}
+.msg.ok{background:rgba(46,204,113,0.12);color:#7be8a4;border:1px solid rgba(46,204,113,0.3);}
+
+table{width:100%;border-collapse:collapse;}
+th{text-align:left;font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-dim);padding:8px 6px;border-bottom:1px solid var(--border);}
+td{padding:6px;border-bottom:1px solid var(--border);}
+td input{padding:6px 8px;font-size:0.8rem;}
+.team-select-row{display:flex;gap:12px;align-items:flex-end;margin-bottom:1.25rem;}
+.team-select-row .field{flex:1;margin-bottom:0;}
+.pos-tag{display:inline-block;font-size:0.65rem;font-weight:800;color:var(--text-dim);padding:2px 6px;border:1px solid var(--border-light);border-radius:4px;}
+.small{font-size:0.72rem;color:var(--text-dim);}
+.login-wrap{max-width:380px;margin:5rem auto;}
+.tabs{display:flex;gap:6px;margin-bottom:1.5rem;}
+.tab{padding:9px 16px;border-radius:7px;font-size:0.72rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;background:rgba(255,255,255,0.04);color:var(--text-muted);border:1px solid var(--border);}
+.tab.active{background:rgba(0,217,255,0.12);color:var(--accent);border-color:rgba(0,217,255,0.35);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">HCA<span>.</span> Admin</div>
+  <div class="sub">Stats Manager</div>
+  <div class="right">
+    <div class="who hidden" id="who-box">Logged in as <strong id="who-name"></strong></div>
+    <button class="btn-ghost hidden" id="logout-btn">Log Out</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- LOGIN -->
+  <div id="view-login" class="login-wrap">
+    <div class="card">
+      <h2>Admin Log In</h2>
+      <div class="desc">Sign in with your admin name and password.</div>
+      <div id="login-msg"></div>
+      <div class="field"><label>Name</label><input id="login-name" autocomplete="username"/></div>
+      <div class="field"><label>Password</label><input id="login-password" type="password" autocomplete="current-password"/></div>
+      <button class="btn-primary" id="login-btn" style="width:100%;">Log In</button>
+    </div>
+
+    <div class="card">
+      <h2>First Time Setup</h2>
+      <div class="desc">No account yet? Create the first admin using the MASTER_KEY set in your server's .env file.</div>
+      <div id="bootstrap-msg"></div>
+      <div class="field"><label>Master Key</label><input id="bs-key" type="password"/></div>
+      <div class="field"><label>Name</label><input id="bs-name"/></div>
+      <div class="field"><label>Password (min 8 chars)</label><input id="bs-password" type="password"/></div>
+      <button class="btn-ghost" id="bootstrap-btn" style="width:100%;">Create Admin Account</button>
+    </div>
+  </div>
+
+  <!-- APP -->
+  <div id="view-app" class="hidden">
+    <div class="tabs">
+      <div class="tab active" data-tab="standings">Standings</div>
+      <div class="tab" data-tab="players">Player Stats</div>
+      <div class="tab" data-tab="admins">Manage Admins</div>
+    </div>
+
+    <!-- STANDINGS TAB -->
+    <div id="tab-standings">
+      <div class="card">
+        <h2>Team Standings</h2>
+        <div class="desc">Update record and rating for each team. Changes save immediately and reflect live on the site.</div>
+        <div id="standings-msg"></div>
+        <table>
+          <thead><tr><th>Team</th><th>OVR</th><th>W</th><th>L</th><th>OTL</th><th>PTS</th><th>GD</th><th></th></tr></thead>
+          <tbody id="standings-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PLAYERS TAB -->
+    <div id="tab-players" class="hidden">
+      <div class="card">
+        <h2>Player Stats</h2>
+        <div class="desc">Pick a team, then edit stat lines directly. Skaters and goalies show different columns.</div>
+        <div class="team-select-row">
+          <div class="field">
+            <label>Team</label>
+            <select id="players-team-select"></select>
+          </div>
+        </div>
+        <div id="players-msg"></div>
+
+        <div class="small" style="margin-bottom:6px;">Skaters</div>
+        <table style="margin-bottom:1.75rem;">
+          <thead><tr>
+            <th>Name</th><th>Pos</th><th>OVR</th><th>GP</th><th>G</th><th>A</th><th>PTS</th>
+            <th>+/-</th><th>Shots</th><th>S%</th><th>PPT</th><th>PIM</th><th>Hits</th><th></th>
+          </tr></thead>
+          <tbody id="skaters-body"></tbody>
+        </table>
+
+        <div class="small" style="margin-bottom:6px;">Goalies</div>
+        <table style="margin-bottom:1.75rem;">
+          <thead><tr>
+            <th>Name</th><th>OVR</th><th>GP</th><th>GW</th><th>SA</th><th>S</th><th>SV%</th><th>GAA</th><th></th>
+          </tr></thead>
+          <tbody id="goalies-body"></tbody>
+        </table>
+
+        <div class="row" style="align-items:flex-end;">
+          <div class="field"><label>New Player Name</label><input id="new-player-name"/></div>
+          <div class="field">
+            <label>Position</label>
+            <select id="new-player-pos">
+              <option>C</option><option>LW</option><option>RW</option><option>D</option><option>G</option>
+            </select>
+          </div>
+          <div class="field" style="max-width:100px;"><label>OVR</label><input id="new-player-ovr" type="number" value="80"/></div>
+          <button class="btn-primary" id="add-player-btn">Add Player</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADMINS TAB -->
+    <div id="tab-admins" class="hidden">
+      <div class="card" style="max-width:420px;">
+        <h2>Add Admin Account</h2>
+        <div class="desc">Create another named login with admin or commissioner access.</div>
+        <div id="admins-msg"></div>
+        <div class="field"><label>Name</label><input id="new-admin-name"/></div>
+        <div class="field"><label>Password (min 8 chars)</label><input id="new-admin-password" type="password"/></div>
+        <div class="field">
+          <label>Role</label>
+          <select id="new-admin-role"><option value="admin">Admin</option><option value="commissioner">Commissioner</option></select>
+        </div>
+        <button class="btn-primary" id="add-admin-btn" style="width:100%;">Create Account</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+let CURRENT_ADMIN = null;
+let TEAMS_CACHE = [];
+
+async function api(path, opts) {
+  const res = await fetch(path, {
+    method: 'GET',
+    headers: { 'Content-Type': 'application/json' },
+    credentials: 'same-origin',
+    ...opts,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || 'Request failed');
+  return data;
+}
+
+function showMsg(elId, text, type) {
+  const el = document.getElementById(elId);
+  el.innerHTML = text ? `<div class="msg ${type}">${text}</div>` : '';
+}
+
+// ---------- auth ----------
+async function checkSession() {
+  const data = await api('/api/admin/me');
+  CURRENT_ADMIN = data.admin;
+  renderAuthState();
+  if (CURRENT_ADMIN) loadStandings();
+}
+
+function renderAuthState() {
+  document.getElementById('view-login').classList.toggle('hidden', !!CURRENT_ADMIN);
+  document.getElementById('view-app').classList.toggle('hidden', !CURRENT_ADMIN);
+  document.getElementById('who-box').classList.toggle('hidden', !CURRENT_ADMIN);
+  document.getElementById('logout-btn').classList.toggle('hidden', !CURRENT_ADMIN);
+  if (CURRENT_ADMIN) document.getElementById('who-name').textContent = `${CURRENT_ADMIN.name} (${CURRENT_ADMIN.role})`;
+}
+
+document.getElementById('login-btn').onclick = async () => {
+  showMsg('login-msg', '', '');
+  const name = document.getElementById('login-name').value.trim();
+  const password = document.getElementById('login-password').value;
+  try {
+    const data = await api('/api/admin/login', { method: 'POST', body: JSON.stringify({ name, password }) });
+    CURRENT_ADMIN = data.admin;
+    renderAuthState();
+    loadStandings();
+  } catch (e) {
+    showMsg('login-msg', e.message, 'err');
+  }
+};
+
+document.getElementById('bootstrap-btn').onclick = async () => {
+  showMsg('bootstrap-msg', '', '');
+  const masterKey = document.getElementById('bs-key').value;
+  const name = document.getElementById('bs-name').value.trim();
+  const password = document.getElementById('bs-password').value;
+  try {
+    await api('/api/admin/bootstrap', { method: 'POST', body: JSON.stringify({ masterKey, name, password }) });
+    showMsg('bootstrap-msg', 'Admin account created — you can log in now.', 'ok');
+    document.getElementById('login-name').value = name;
+  } catch (e) {
+    showMsg('bootstrap-msg', e.message, 'err');
+  }
+};
+
+document.getElementById('logout-btn').onclick = async () => {
+  await api('/api/admin/logout', { method: 'POST' });
+  CURRENT_ADMIN = null;
+  renderAuthState();
+};
+
+// ---------- tabs ----------
+document.querySelectorAll('.tab').forEach((tab) => {
+  tab.onclick = () => {
+    document.querySelectorAll('.tab').forEach((t) => t.classList.remove('active'));
+    tab.classList.add('active');
+    ['standings', 'players', 'admins'].forEach((id) => {
+      document.getElementById(`tab-${id}`).classList.toggle('hidden', id !== tab.dataset.tab);
+    });
+    if (tab.dataset.tab === 'players') loadTeamSelect();
+  };
+});
+
+// ---------- standings ----------
+async function loadStandings() {
+  const data = await api('/api/teams');
+  TEAMS_CACHE = data.teams;
+  const body = document.getElementById('standings-body');
+  body.innerHTML = TEAMS_CACHE.map((t) => `
+    <tr data-id="${t.id}">
+      <td><strong>${t.city} ${t.name}</strong></td>
+      <td><input type="number" data-f="ovr" value="${t.ovr}" style="width:70px;"/></td>
+      <td><input type="number" data-f="w" value="${t.w}" style="width:60px;"/></td>
+      <td><input type="number" data-f="l" value="${t.l}" style="width:60px;"/></td>
+      <td><input type="number" data-f="otl" value="${t.otl}" style="width:60px;"/></td>
+      <td><input type="number" data-f="pts" value="${t.pts}" style="width:60px;"/></td>
+      <td><input type="number" data-f="gd" value="${t.gd}" style="width:60px;"/></td>
+      <td><button class="btn-primary save-team-btn">Save</button></td>
+    </tr>
+  `).join('');
+
+  body.querySelectorAll('.save-team-btn').forEach((btn) => {
+    btn.onclick = async () => {
+      const tr = btn.closest('tr');
+      const id = tr.dataset.id;
+      const payload = {};
+      tr.querySelectorAll('input[data-f]').forEach((inp) => { payload[inp.dataset.f] = Number(inp.value); });
+      btn.disabled = true;
+      try {
+        await api(`/api/teams/${id}`, { method: 'PUT', body: JSON.stringify(payload) });
+        showMsg('standings-msg', 'Saved.', 'ok');
+      } catch (e) {
+        showMsg('standings-msg', e.message, 'err');
+      } finally {
+        btn.disabled = false;
+        setTimeout(() => showMsg('standings-msg', '', ''), 2000);
+      }
+    };
+  });
+}
+
+// ---------- players ----------
+async function loadTeamSelect() {
+  if (!TEAMS_CACHE.length) {
+    const data = await api('/api/teams');
+    TEAMS_CACHE = data.teams;
+  }
+  const select = document.getElementById('players-team-select');
+  select.innerHTML = TEAMS_CACHE.map((t) => `<option value="${t.id}">${t.city} ${t.name}</option>`).join('');
+  select.onchange = () => loadRoster(select.value);
+  loadRoster(select.value);
+}
+
+async function loadRoster(teamId) {
+  if (!teamId) return;
+  const data = await api(`/api/teams/${teamId}`);
+  const skaters = data.players.filter((p) => p.pos !== 'G');
+  const goalies = data.players.filter((p) => p.pos === 'G');
+
+  document.getElementById('skaters-body').innerHTML = skaters.map((p) => playerRowSkater(p)).join('');
+  document.getElementById('goalies-body').innerHTML = goalies.map((p) => playerRowGoalie(p)).join('');
+
+  attachPlayerHandlers();
+
+  document.getElementById('add-player-btn').onclick = async () => {
+    const name = document.getElementById('new-player-name').value.trim();
+    const pos = document.getElementById('new-player-pos').value;
+    const ovr = Number(document.getElementById('new-player-ovr').value) || 0;
+    if (!name) return showMsg('players-msg', 'Enter a player name first.', 'err');
+    try {
+      await api(`/api/teams/${teamId}/players`, { method: 'POST', body: JSON.stringify({ name, pos, ovr }) });
+      document.getElementById('new-player-name').value = '';
+      showMsg('players-msg', 'Player added.', 'ok');
+      loadRoster(teamId);
+    } catch (e) {
+      showMsg('players-msg', e.message, 'err');
+    }
+  };
+}
+
+function playerRowSkater(p) {
+  return `<tr data-id="${p.id}">
+    <td><input data-f="name" value="${escapeAttr(p.name)}" style="width:140px;"/></td>
+    <td><span class="pos-tag">${p.pos}</span></td>
+    <td><input type="number" data-f="ovr" value="${p.ovr}" style="width:55px;"/></td>
+    <td><input type="number" data-f="gp" value="${p.gp}" style="width:50px;"/></td>
+    <td><input type="number" data-f="g" value="${p.g}" style="width:50px;"/></td>
+    <td><input type="number" data-f="a" value="${p.a}" style="width:50px;"/></td>
+    <td><input type="number" data-f="pts_s" value="${p.pts_s}" style="width:50px;"/></td>
+    <td><input type="number" data-f="plusminus" value="${p.plusminus}" style="width:55px;"/></td>
+    <td><input type="number" data-f="shots" value="${p.shots}" style="width:55px;"/></td>
+    <td><input type="number" step="0.001" data-f="shot_pct" value="${p.shot_pct}" style="width:65px;"/></td>
+    <td><input data-f="ppt" value="${p.ppt}" style="width:60px;"/></td>
+    <td><input type="number" data-f="pim" value="${p.pim}" style="width:50px;"/></td>
+    <td><input type="number" data-f="hits" value="${p.hits}" style="width:55px;"/></td>
+    <td><div class="row" style="gap:6px;"><button class="btn-primary save-player-btn">Save</button><button class="btn-danger del-player-btn">Del</button></div></td>
+  </tr>`;
+}
+
+function playerRowGoalie(p) {
+  return `<tr data-id="${p.id}">
+    <td><input data-f="name" value="${escapeAttr(p.name)}" style="width:140px;"/></td>
+    <td><input type="number" data-f="ovr" value="${p.ovr}" style="width:55px;"/></td>
+    <td><input type="number" data-f="gp" value="${p.gp}" style="width:50px;"/></td>
+    <td><input type="number" data-f="gw" value="${p.gw}" style="width:50px;"/></td>
+    <td><input type="number" data-f="sa" value="${p.sa}" style="width:60px;"/></td>
+    <td><input type="number" data-f="s" value="${p.s}" style="width:60px;"/></td>
+    <td><input type="number" step="0.001" data-f="svp" value="${p.svp}" style="width:65px;"/></td>
+    <td><input type="number" step="0.01" data-f="gaa" value="${p.gaa}" style="width:60px;"/></td>
+    <td><div class="row" style="gap:6px;"><button class="btn-primary save-player-btn">Save</button><button class="btn-danger del-player-btn">Del</button></div></td>
+  </tr>`;
+}
+
+function escapeAttr(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+}
+
+function attachPlayerHandlers() {
+  document.querySelectorAll('.save-player-btn').forEach((btn) => {
+    btn.onclick = async () => {
+      const tr = btn.closest('tr');
+      const id = tr.dataset.id;
+      const payload = {};
+      tr.querySelectorAll('input[data-f]').forEach((inp) => {
+        const f = inp.dataset.f;
+        payload[f] = ['name', 'ppt'].includes(f) ? inp.value : Number(inp.value);
+      });
+      btn.disabled = true;
+      try {
+        await api(`/api/players/${id}`, { method: 'PUT', body: JSON.stringify(payload) });
+        showMsg('players-msg', 'Saved.', 'ok');
+      } catch (e) {
+        showMsg('players-msg', e.message, 'err');
+      } finally {
+        btn.disabled = false;
+        setTimeout(() => showMsg('players-msg', '', ''), 2000);
+      }
+    };
+  });
+
+  document.querySelectorAll('.del-player-btn').forEach((btn) => {
+    btn.onclick = async () => {
+      if (!confirm('Remove this player?')) return;
+      const tr = btn.closest('tr');
+      const id = tr.dataset.id;
+      try {
+        await api(`/api/players/${id}`, { method: 'DELETE' });
+        tr.remove();
+      } catch (e) {
+        showMsg('players-msg', e.message, 'err');
+      }
+    };
+  });
+}
+
+// ---------- admins ----------
+document.getElementById('add-admin-btn').onclick = async () => {
+  showMsg('admins-msg', '', '');
+  const name = document.getElementById('new-admin-name').value.trim();
+  const password = document.getElementById('new-admin-password').value;
+  const role = document.getElementById('new-admin-role').value;
+  try {
+    await api('/api/admin/commissioners', { method: 'POST', body: JSON.stringify({ name, password, role }) });
+    showMsg('admins-msg', `Account "${name}" created.`, 'ok');
+    document.getElementById('new-admin-name').value = '';
+    document.getElementById('new-admin-password').value = '';
+  } catch (e) {
+    showMsg('admins-msg', e.message, 'err');
+  }
+};
+
+checkSession();
+</script>
+</body>
+</html>

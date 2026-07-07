@@ -1,0 +1,6546 @@
+{
+  "TEAMS": [
+    {
+      "id": "towers",
+      "city": "Toronto",
+      "name": "Towers",
+      "color": "#CC0000",
+      "conf": "East",
+      "ovr": 92,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "storm",
+      "city": "Montreal",
+      "name": "Storm",
+      "color": "#330303",
+      "conf": "East",
+      "ovr": 89,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "voyageurs",
+      "city": "Quebec",
+      "name": "Voyageurs",
+      "color": "#1B3A6B",
+      "conf": "East",
+      "ovr": 90,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "legends",
+      "city": "New York",
+      "name": "Legends",
+      "color": "#D3AF37",
+      "conf": "East",
+      "ovr": 92,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "bulldogs",
+      "city": "Buffalo",
+      "name": "Bulldogs",
+      "color": "#F5C518",
+      "conf": "East",
+      "ovr": 88,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "waves",
+      "city": "Miami",
+      "name": "Waves",
+      "color": "#E91E8C",
+      "conf": "East",
+      "ovr": 87,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "liberty",
+      "city": "Philadelphia",
+      "name": "Liberty",
+      "color": "#39FF99",
+      "conf": "East",
+      "ovr": 91,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "firebirds",
+      "city": "Florida",
+      "name": "Firebirds",
+      "color": "#FF4500",
+      "conf": "East",
+      "ovr": 92,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "imperials",
+      "city": "New York",
+      "name": "Imperials",
+      "color": "#0038A8",
+      "conf": "East",
+      "ovr": 91,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "outlaws",
+      "city": "Alberta",
+      "name": "Outlaws",
+      "color": "#8B1A1A",
+      "conf": "West",
+      "ovr": 92,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "stags",
+      "city": "Seattle",
+      "name": "Stags",
+      "color": "#9B59B6",
+      "conf": "West",
+      "ovr": 93,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "comets",
+      "city": "Colorado",
+      "name": "Comets",
+      "color": "#E65100",
+      "conf": "West",
+      "ovr": 92,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "magic",
+      "city": "Los Angeles",
+      "name": "Magic",
+      "color": "#7B2FBE",
+      "conf": "West",
+      "ovr": 93,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "notes",
+      "city": "St. Louis",
+      "name": "Notes",
+      "color": "#5BB8F5",
+      "conf": "West",
+      "ovr": 91,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "ghostpirates",
+      "city": "Portland",
+      "name": "Ghost Pirates",
+      "color": "#39FF14",
+      "conf": "West",
+      "ovr": 88,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "rams",
+      "city": "Chicago",
+      "name": "Rams",
+      "color": "#4A6FA5",
+      "conf": "West",
+      "ovr": 92,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "longhorns",
+      "city": "Dallas",
+      "name": "Longhorns",
+      "color": "#1A3A6B",
+      "conf": "West",
+      "ovr": 92,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    },
+    {
+      "id": "pirates",
+      "city": "San Francisco",
+      "name": "Pirates",
+      "color": "#9B1515",
+      "conf": "West",
+      "ovr": 91,
+      "w": 0,
+      "l": 0,
+      "otl": 0,
+      "pts": 0,
+      "gd": 0
+    }
+  ],
+  "ROSTERS": {
+    "towers": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Dixon Nils",
+            "Connor Bedard",
+            "Porter Martone"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Jason Robertson",
+            "Evgeni Malkin",
+            "Nick Brown"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Juraj Slafkovsky",
+            "Steven Stamkos",
+            "Rickard Rakell"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Cole Perfetti",
+            "Ryan O'Reilly",
+            "Viktor Arvidsson"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Jake Sanderson",
+            "Gustav Forsling"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Dmitry Orlov",
+            "Rasmus Sandin"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Marcus Pettersson",
+            "Kevin Bahl"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Dixon Nils",
+          "pos": "LW",
+          "ovr": 99,
+          "gp": 4,
+          "g": 2,
+          "a": 2,
+          "pts_s": 4,
+          "plusminus": 1,
+          "shots": 8,
+          "shot_pct": 0.25,
+          "ppt": "1:24",
+          "pim": 0,
+          "hits": 10
+        },
+        {
+          "name": "Connor Bedard",
+          "pos": "C",
+          "ovr": 94,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 0,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "1:46",
+          "pim": 2,
+          "hits": 7
+        },
+        {
+          "name": "Porter Martone",
+          "pos": "RW",
+          "ovr": 96,
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts_s": 3,
+          "plusminus": 1,
+          "shots": 4,
+          "shot_pct": 0.5,
+          "ppt": "3:09",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Jason Robertson",
+          "pos": "LW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 2,
+          "a": 4,
+          "pts_s": 6,
+          "plusminus": 5,
+          "shots": 5,
+          "shot_pct": 0.4,
+          "ppt": "2:27",
+          "pim": 2,
+          "hits": 9
+        },
+        {
+          "name": "Evgeni Malkin",
+          "pos": "C",
+          "ovr": 87,
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts_s": 2,
+          "plusminus": -1,
+          "shots": 5,
+          "shot_pct": 0.4,
+          "ppt": "1:59",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Nick Brown",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 3,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "1:07",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Juraj Slafkovsky",
+          "pos": "LW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 4,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "3:43",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Steven Stamkos",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:48",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Rickard Rakell",
+          "pos": "RW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "1:07",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Cole Perfetti",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Ryan O'Reilly",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 7,
+          "shot_pct": 0.143,
+          "ppt": "1:07",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Viktor Arvidsson",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jake Sanderson",
+          "pos": "D",
+          "ovr": 89,
+          "gp": 4,
+          "g": 0,
+          "a": 3,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "4:10",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Gustav Forsling",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 3,
+          "pts_s": 4,
+          "plusminus": 2,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "3:42",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Dmitry Orlov",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -2,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "0:59",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Rasmus Sandin",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:21",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Marcus Pettersson",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:53",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Kevin Bahl",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 4,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:28",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Logan Thompson",
+          "pos": "G",
+          "ovr": 89,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 1.71,
+          "svp": 0.911,
+          "sa": 79,
+          "s": 72
+        },
+        {
+          "name": "Lukas Dostal",
+          "pos": "G",
+          "ovr": 86,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "storm": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Beckett Sennecke",
+            "Xavier Feathers",
+            "Ivan Demidov"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Brandon Hagel",
+            "Caleb Desnoyers",
+            "Mitch Marner"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Aliaksei Protas",
+            "Tij Iginla",
+            "Seth Jarvis"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Lawson Crouse",
+            "Sam Honzek",
+            "Jack Quinn"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Matthew Schaefer",
+            "Axel Sandin-Pellikka"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Bowen Byram",
+            "Brock Faber"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Sam Edvinsson",
+            "Olen Zellweger"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Ivan Demidov",
+          "pos": "RW",
+          "ovr": 93,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "2:08",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Mitch Marner",
+          "pos": "RW",
+          "ovr": 91,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 8,
+          "shot_pct": 0,
+          "ppt": "4:24",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Seth Jarvis",
+          "pos": "RW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "4:02",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Beckett Sennecke",
+          "pos": "LW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": -3,
+          "shots": 9,
+          "shot_pct": 0.111,
+          "ppt": "6:58",
+          "pim": 5,
+          "hits": 8
+        },
+        {
+          "name": "Brandon Hagel",
+          "pos": "LW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 7,
+          "shot_pct": 0,
+          "ppt": "5:20",
+          "pim": 0,
+          "hits": 12
+        },
+        {
+          "name": "Jack Quinn",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:30",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Lawson Crouse",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:54",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Aliaksei Protas",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "2:02",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Xavier Feathers",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:24",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Tij Iginla",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "0:35",
+          "pim": 2,
+          "hits": 1
+        },
+        {
+          "name": "Samuel Honzek",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Caleb Desnoyers",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "1:31",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Brady Martin",
+          "pos": "C",
+          "ovr": 79,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Brock Faber",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "1:38",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Matthew Schaefer",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "1:31",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Bowen Byram",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:46",
+          "pim": 10,
+          "hits": 5
+        },
+        {
+          "name": "Simon Edvinsson",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:45",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Olen Zellweger",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "2:21",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Axel Sandin-Pellikka",
+          "pos": "D",
+          "ovr": 82,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:34",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Carson Bjarnason",
+          "pos": "G",
+          "ovr": 86,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 1.71,
+          "svp": 0.912,
+          "sa": 72,
+          "s": 66
+        },
+        {
+          "name": "Jakub Dobes",
+          "pos": "G",
+          "ovr": 84,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "voyageurs": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Kyle Connor",
+            "Clayton MacLordan",
+            "James Hagens"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Pavel Dorofeyev",
+            "Dylan Strome",
+            "Matthew Knies"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Dylan Holloway",
+            "Anton Lundell",
+            "Tom Wilson"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Alex Lafreniere",
+            "Casey Mittelstadt",
+            "Jack Roslovic"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Brandon Montour",
+            "Charlie McAvoy"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "BJ Tucker",
+            "Artem Zub"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Thomas Harley",
+            "Christopher Tanev"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "James Hagens",
+          "pos": "C",
+          "ovr": 92,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Kyle Connor",
+          "pos": "LW",
+          "ovr": 92,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -2,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "5:02",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Tom Wilson",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "1:20",
+          "pim": 7,
+          "hits": 9
+        },
+        {
+          "name": "Clayton MacLordan",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "0:58",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Matthew Knies",
+          "pos": "LW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:59",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Anton Lundell",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "0:46",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Dylan Strome",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:08",
+          "pim": 5,
+          "hits": 1
+        },
+        {
+          "name": "Pavel Dorofeyev",
+          "pos": "LW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "0:47",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Casey Mittelstadt",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Alexis Lafreniere",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:44",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Dylan Holloway",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:49",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Jack Roslovic",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "1:34",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Charlie McAvoy",
+          "pos": "D",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:25",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Thomas Harley",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "3:06",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Brandon Montour",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:49",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Artem Zub",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Christopher Tanev",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:44",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "BJ Tucker",
+          "pos": "D",
+          "ovr": 81,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:42",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Colin Graf",
+          "pos": "C",
+          "ovr": 81,
+          "gp": 0,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jeremy Swayman",
+          "pos": "G",
+          "ovr": 90,
+          "gp": 4,
+          "gw": 0,
+          "gaa": 2,
+          "svp": 0.897,
+          "sa": 39,
+          "s": 35
+        },
+        {
+          "name": "Filip Gustavsson",
+          "pos": "G",
+          "ovr": 86,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "legends": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Anders Lee",
+            "Sidney Crosby",
+            "David Pastrnak"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "",
+            "Mark Scheifele",
+            ""
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "",
+            "Nick Suzuki",
+            "Jackson Blake"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "Bo Horvat",
+            ""
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "",
+            "Mikhail Sergachev"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Seth Jones",
+            "Esa Lindell"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Seamus Casey",
+            "Rasmus Jarnkrok"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "David Pastrnak",
+          "pos": "RW",
+          "ovr": 95,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 0,
+          "shots": 9,
+          "shot_pct": 0.111,
+          "ppt": "5:31",
+          "pim": 2,
+          "hits": 1
+        },
+        {
+          "name": "Jackson Blake",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Sidney Crosby",
+          "pos": "C",
+          "ovr": 92,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "4:07",
+          "pim": 2,
+          "hits": 1
+        },
+        {
+          "name": "Mark Scheifele",
+          "pos": "C",
+          "ovr": 91,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 8,
+          "shot_pct": 0.125,
+          "ppt": "5:10",
+          "pim": 2,
+          "hits": 2
+        },
+        {
+          "name": "Nick Suzuki",
+          "pos": "C",
+          "ovr": 91,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "3:49",
+          "pim": 2,
+          "hits": 4
+        },
+        {
+          "name": "Bo Horvat",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:29",
+          "pim": 2,
+          "hits": 4
+        },
+        {
+          "name": "Matthew Poitras",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Matt Duchene",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:40",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Anders Lee",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "2:24",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Mikhail Sergachev",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "2:52",
+          "pim": 0,
+          "hits": 8
+        },
+        {
+          "name": "Seth Jones",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -3,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "3:25",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Esa Lindell",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:34",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Seamus Casey",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Kaapo Dach",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:16",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jack Hughes",
+          "pos": "C",
+          "ovr": 93,
+          "gp": 4,
+          "g": 0,
+          "a": 4,
+          "pts_s": 4,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "3:13",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Filip Hronek",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 4,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "2:49",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Jacob Markstrom",
+          "pos": "G",
+          "ovr": 88,
+          "gp": 4,
+          "gw": 0,
+          "gaa": 2.67,
+          "svp": 0.843,
+          "sa": 51,
+          "s": 43
+        },
+        {
+          "name": "Brandon Bussi",
+          "pos": "G",
+          "ovr": 85,
+          "gp": 1,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "bulldogs": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Kevin Fiala",
+            "Will Smith",
+            "Mikko Rantanen"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Andre Burakovsky",
+            "Michael Misa",
+            "Valeri Nichushkin"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Jesse Seppanen",
+            "Adam Lowry",
+            "Patrick Kane"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "Ridly Greig",
+            "Marco Woodman"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Dmitry Simashev",
+            "Evan Bouchard"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Josh Morrissey",
+            "J.J. Moser"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Nate Schmidt",
+            "Sam Malinski"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Mikko Rantanen",
+          "pos": "RW",
+          "ovr": 92,
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts_s": 2,
+          "plusminus": -2,
+          "shots": 8,
+          "shot_pct": 0.25,
+          "ppt": "3:02",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Kevin Fiala",
+          "pos": "LW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -4,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "3:20",
+          "pim": 2,
+          "hits": 3
+        },
+        {
+          "name": "Valeri Nichushkin",
+          "pos": "RW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "3:02",
+          "pim": 2,
+          "hits": 1
+        },
+        {
+          "name": "Patrick Kane",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "0:52",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Marco Woodman",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Jimmy Snuggerud",
+          "pos": "RW",
+          "ovr": 82,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Will Smith",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Michael Misa",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 1,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "3:23",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Adam Lowry",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:34",
+          "pim": 2,
+          "hits": 4
+        },
+        {
+          "name": "Ridly Greig",
+          "pos": "C",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Andre Burakovsky",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:41",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jesse Seppanen",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Dmitri Simashev",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:51",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Evan Bouchard",
+          "pos": "D",
+          "ovr": 90,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": -6,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "2:21",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Josh Morrissey",
+          "pos": "D",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": -3,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "2:15",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "J.J. Moser",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "1:51",
+          "pim": 2,
+          "hits": 3
+        },
+        {
+          "name": "Nate Schmidt",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "1:26",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Sergei Bobrovsky",
+          "pos": "G",
+          "ovr": 87,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 5.94,
+          "svp": 0.809,
+          "sa": 68,
+          "s": 55
+        },
+        {
+          "name": "Carter George",
+          "pos": "G",
+          "ovr": 86,
+          "gp": 1,
+          "gw": 0,
+          "gaa": 7.25,
+          "svp": 0.5,
+          "sa": 8,
+          "s": 4
+        }
+      ]
+    },
+    "waves": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Brad Marchand",
+            "Anthony Cirelli",
+            "Dawson Mercer"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Victor Eklund",
+            "Claude Giroux",
+            ""
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Filip Ekberg",
+            "Matthew Savoie",
+            ""
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Danton Heinen",
+            "Shane Pinto",
+            "Shamar Moses"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Colton Parayko",
+            "Dylan DeMelo"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Ryan Pulock",
+            "Michael Matheson"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Zeev Buium",
+            "Kevin Korchinski"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Brad Marchand",
+          "pos": "LW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -4,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "2:40",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Victor Eklund",
+          "pos": "LW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 3,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "2:09",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Filip Ekberg",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "1:14",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Danton Heinen",
+          "pos": "LW",
+          "ovr": 81,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Dawson Mercer",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:11",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Shamar Moses",
+          "pos": "RW",
+          "ovr": 79,
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts_s": 2,
+          "plusminus": 2,
+          "shots": 2,
+          "shot_pct": 100,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Anthony Cirelli",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "3:33",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Claude Giroux",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 3,
+          "pts_s": 3,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "3:36",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Matthew Savoie",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -3,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "5:00",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Shane Pinto",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:20",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jett Luchanko",
+          "pos": "C",
+          "ovr": 83,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "1:04",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Fraser Minten",
+          "pos": "C",
+          "ovr": 82,
+          "gp": 4,
+          "g": 3,
+          "a": 0,
+          "pts_s": 3,
+          "plusminus": 2,
+          "shots": 6,
+          "shot_pct": 0.667,
+          "ppt": "3:11",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Colton Parayko",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "4:20",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Dylan DeMelo",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:30",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Ryan Pulock",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 3,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:45",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Michael Matheson",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:47",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Zeev Buium",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:33",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Kevin Korchinski",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:51",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Brenden Dillon",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -3,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:12",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Thatcher Demko",
+          "pos": "G",
+          "ovr": 88,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 2.64,
+          "svp": 0.871,
+          "sa": 47,
+          "s": 41
+        },
+        {
+          "name": "Mackenzie Blackwood",
+          "pos": "G",
+          "ovr": 85,
+          "gp": 1,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 1,
+          "sa": 5,
+          "s": 5
+        }
+      ]
+    },
+    "liberty": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Alex Ovechkin",
+            "Sam Bennett",
+            "Clayton Keller"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Carter Verhaeghe",
+            "Logan Stankoven",
+            "Drake Batherson"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Nikolaj Ehlers",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Jake Neighbours",
+            "Noah Cates",
+            "Trevor Moore"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Roman Josi",
+            "Jakob Chychrun"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Jackson LaCombe",
+            "Travis Sanheim"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Brandon Carlo",
+            "Sean Walker"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Clayton Keller",
+          "pos": "RW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:56",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Drake Batherson",
+          "pos": "RW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 4,
+          "a": 0,
+          "pts_s": 4,
+          "plusminus": 1,
+          "shots": 7,
+          "shot_pct": 0.571,
+          "ppt": "1:43",
+          "pim": 0,
+          "hits": 9
+        },
+        {
+          "name": "Sam Bennett",
+          "pos": "C",
+          "ovr": 87,
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts_s": 3,
+          "plusminus": 2,
+          "shots": 12,
+          "shot_pct": 0.167,
+          "ppt": "5:00",
+          "pim": 2,
+          "hits": 6
+        },
+        {
+          "name": "Logan Stankoven",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "5:34",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Mikael Backlund",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:41",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Jordan Staal",
+          "pos": "C",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:03",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Alex Ovechkin",
+          "pos": "LW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 3,
+          "shots": 11,
+          "shot_pct": 0.091,
+          "ppt": "2:52",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Carter Verhaeghe",
+          "pos": "LW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 4,
+          "pts_s": 5,
+          "plusminus": 2,
+          "shots": 7,
+          "shot_pct": 0.143,
+          "ppt": "4:23",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Nikolaj Ehlers",
+          "pos": "LW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -2,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "6:53",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Jake Neighbours",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "1:11",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Trevor Moore",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:08",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Noah Cates",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Roman Josi",
+          "pos": "D",
+          "ovr": 92,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "4:54",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Jakob Chychrun",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:05",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Jackson LaCombe",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:58",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Travis Sanheim",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "2:18",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Brandon Carlo",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "3:35",
+          "pim": 2,
+          "hits": 6
+        },
+        {
+          "name": "Sean Walker",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:34",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Igor Shesterkin",
+          "pos": "G",
+          "ovr": 90,
+          "gp": 4,
+          "gw": 3,
+          "gaa": 1.23,
+          "svp": 0.973,
+          "sa": 73,
+          "s": 69
+        },
+        {
+          "name": "Dan Vladar",
+          "pos": "G",
+          "ovr": 84,
+          "gp": 1,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "firebirds": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Gavin McKenna",
+            "Macklin Celebrini",
+            "Konsta Helenius"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "JJ Peterka",
+            "Cutter Gauthier",
+            "Dylan Guenther"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Ivan Barbashev",
+            "Brock Nelson",
+            "Andrei Svechnikov"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Vasily Killzachyn",
+            "Nazem Kadri",
+            "Cole Eiserman"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Alexander Nikishin",
+            "Noah Dobson"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Lane Hutson",
+            "Sean Durzi"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Mikey Anderson",
+            "Michael Kesselring"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Gavin McKenna",
+          "pos": "LW",
+          "ovr": 96,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 2,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "1:34",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Macklin Celebrini",
+          "pos": "C",
+          "ovr": 94,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "3:28",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Andrei Svechnikov",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "1:36",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "JJ Peterka",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "4:20",
+          "pim": 2,
+          "hits": 8
+        },
+        {
+          "name": "Konsta Helenius",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "3:08",
+          "pim": 2,
+          "hits": 1
+        },
+        {
+          "name": "Dylan Guenther",
+          "pos": "LW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "3:50",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Cutter Gauthier",
+          "pos": "LW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "1:21",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Ivan Barbashev",
+          "pos": "LW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "1:54",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Cole Eiserman",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:17",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Brock Nelson",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:02",
+          "pim": 2,
+          "hits": 5
+        },
+        {
+          "name": "Nazem Kadri",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "1:30",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Yanni Gourde",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Lane Hutson",
+          "pos": "D",
+          "ovr": 90,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "0:34",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Noah Dobson",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:34",
+          "pim": 5,
+          "hits": 9
+        },
+        {
+          "name": "Sean Durzi",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 7,
+          "shot_pct": 0,
+          "ppt": "1:40",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Mikey Anderson",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "2:16",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Alexander Nikishin",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "2:22",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Jacob Trouba",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:30",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Sebastian Cossa",
+          "pos": "G",
+          "ovr": 89,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 1.19,
+          "svp": 0.926,
+          "sa": 81,
+          "s": 75
+        },
+        {
+          "name": "Jet Greaves",
+          "pos": "G",
+          "ovr": 84,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "imperials": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Vyacheslav Novikov",
+            "Adam Fantilli",
+            "Dylan Cozens"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Matthew Tkachuk",
+            "Marco Rossi",
+            "Jake DeBrusk"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Roope Hintz",
+            "J.T. Miller",
+            "Mackie Samoskevich"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Sean Monahan",
+            "Filip Chytil",
+            "Kiefer Sherwood"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Jonas Brodin",
+            "Landon Dupont"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Jonas Siegenthaler",
+            "Erik Karlsson"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "K'Andre Miller",
+            "Zach Whitecloud"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Adam Fantilli",
+          "pos": "C",
+          "ovr": 97,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Landon Dupont",
+          "pos": "D",
+          "ovr": 91,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Roope Hintz",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -3,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "2:48",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Marco Rossi",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "2:27",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Dylan Cozens",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": -2,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "5:08",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "J.T. Miller",
+          "pos": "C",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 6,
+          "shot_pct": 0,
+          "ppt": "6:08",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Matthew Tkachuk",
+          "pos": "LW",
+          "ovr": 93,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -3,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "3:08",
+          "pim": 0,
+          "hits": 13
+        },
+        {
+          "name": "Jake DeBrusk",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 11,
+          "shot_pct": 0.091,
+          "ppt": "4:30",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Kiefer Sherwood",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:56",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Mackie Samoskevich",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Sean Monahan",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:19",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Erik Karlsson",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "2:36",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Jonas Brodin",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -3,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "5:42",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Jonas Siegenthaler",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:20",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "K'Andre Miller",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "1:31",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Vyacheslav Novikov",
+          "pos": "LW",
+          "ovr": 92,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "4:26",
+          "pim": 4,
+          "hits": 4
+        },
+        {
+          "name": "Zach Whitecloud",
+          "pos": "D",
+          "ovr": 82,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:43",
+          "pim": 0,
+          "hits": 8
+        },
+        {
+          "name": "Dustin Wolf",
+          "pos": "G",
+          "ovr": 87,
+          "gp": 4,
+          "gw": 0,
+          "gaa": 2.04,
+          "svp": 0.85,
+          "sa": 22,
+          "s": 19
+        },
+        {
+          "name": "Yaroslav Askarov",
+          "pos": "G",
+          "ovr": 83,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 3.95,
+          "svp": 0.697,
+          "sa": 33,
+          "s": 23
+        }
+      ]
+    },
+    "outlaws": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Ryan Nugent-Hopkins",
+            "Wyatt Johnston",
+            "Tage Thompson"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Alex Lavoie",
+            "Sebastian Aho",
+            "Charlie Coyle"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Lucas Raymond",
+            "Nick Schmaltz",
+            "Elias Lindholm"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Anthony Mantha",
+            "Shane Wright",
+            "Jonathan Marchessault"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Zach Werenski",
+            "Kris Letang"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Victor Hedman",
+            "Simon Nemec"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Pavel Mintykov",
+            "Owen Power"
+          ]
+        }
+      ],
+      "players": [
+        null,
+        {
+          "name": "Tage Thompson",
+          "pos": "C",
+          "ovr": 91,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 10,
+          "shot_pct": 0.1,
+          "ppt": "7:31",
+          "pim": 2,
+          "hits": 9
+        },
+        {
+          "name": "Wyatt Johnston",
+          "pos": "C",
+          "ovr": 91,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "3:56",
+          "pim": 0,
+          "hits": 9
+        },
+        {
+          "name": "Sebastian Aho",
+          "pos": "C",
+          "ovr": 90,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 7,
+          "shot_pct": 0.143,
+          "ppt": "7:05",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Nick Schmaltz",
+          "pos": "C",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "5:23",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Charlie Coyle",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "3:54",
+          "pim": 5,
+          "hits": 4
+        },
+        {
+          "name": "Elias Lindholm",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:54",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Lucas Raymond",
+          "pos": "RW",
+          "ovr": 89,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 2,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "3:18",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Jonathan Marchessault",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "2:41",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Anthony Mantha",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:25",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Ryan Nugent-Hopkins",
+          "pos": "C",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "3:35",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Alexis Lavoie",
+          "pos": "LW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 4,
+          "a": 0,
+          "pts_s": 4,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 1.333,
+          "ppt": "4:23",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Zach Werenski",
+          "pos": "D",
+          "ovr": 94,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:55",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Kris Letang",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 6,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "3:51",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Simon Nemec",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "3:32",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Owen Power",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 4,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "4:04",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Pavel Mintyukov",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:42",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Victor Hedman",
+          "pos": "D",
+          "ovr": 91,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -5,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "4:25",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Connor Hellebuyck",
+          "pos": "G",
+          "ovr": 92,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 2.52,
+          "svp": 0.853,
+          "sa": 73,
+          "s": 62
+        },
+        {
+          "name": "Devon Cooley",
+          "pos": "G",
+          "ovr": 80,
+          "gp": 1,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 1,
+          "sa": 1,
+          "s": 1
+        }
+      ]
+    },
+    "stags": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Malcom Spence",
+            "Nathan MacKinnon",
+            "Alex Tuch"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Chris Kreider",
+            "Jack Eichel",
+            "Troy Terry"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Eeli Tolvanen",
+            "Brayden Point",
+            "Luke Evangelista"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "Tyson McDermott",
+            "Justin Carbonneau"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Quinn Hughes",
+            "Artyom Levshunov"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Shea Theodore",
+            "Damon Severson"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Brenden Dillon",
+            "Erik Cernak"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Nathan MacKinnon",
+          "pos": "C",
+          "ovr": 98,
+          "gp": 4,
+          "g": 4,
+          "a": 2,
+          "pts_s": 6,
+          "plusminus": 9,
+          "shots": 9,
+          "shot_pct": 0.444,
+          "ppt": "7:44",
+          "pim": 0,
+          "hits": 11
+        },
+        {
+          "name": "Jack Eichel",
+          "pos": "C",
+          "ovr": 94,
+          "gp": 4,
+          "g": 3,
+          "a": 6,
+          "pts_s": 9,
+          "plusminus": 7,
+          "shots": 12,
+          "shot_pct": 0.25,
+          "ppt": "6:17",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Brayden Point",
+          "pos": "C",
+          "ovr": 89,
+          "gp": 4,
+          "g": 3,
+          "a": 1,
+          "pts_s": 4,
+          "plusminus": 3,
+          "shots": 6,
+          "shot_pct": 0.5,
+          "ppt": "4:23",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Tyson McDermott",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "1:45",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Mathew Barzal",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "7:12",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Pavel Zacha",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Malcom Spence",
+          "pos": "LW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 5,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "2:55",
+          "pim": 5,
+          "hits": 8
+        },
+        {
+          "name": "Chris Kreider",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:57",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Eeli Tolvanen",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "1:42",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Alex Tuch",
+          "pos": "RW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 4,
+          "pts_s": 5,
+          "plusminus": 8,
+          "shots": 8,
+          "shot_pct": 0.125,
+          "ppt": "7:33",
+          "pim": 0,
+          "hits": 9
+        },
+        {
+          "name": "Troy Terry",
+          "pos": "RW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 4,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "2:37",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Luke Evangelista",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Justin Carbonneau",
+          "pos": "RW",
+          "ovr": 68,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Quinn Hughes",
+          "pos": "D",
+          "ovr": 95,
+          "gp": 4,
+          "g": 0,
+          "a": 4,
+          "pts_s": 4,
+          "plusminus": 7,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "4:04",
+          "pim": 0,
+          "hits": 9
+        },
+        {
+          "name": "Artyom Levshunov",
+          "pos": "D",
+          "ovr": 89,
+          "gp": 4,
+          "g": 1,
+          "a": 3,
+          "pts_s": 4,
+          "plusminus": 8,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "4:03",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Shea Theodore",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "4:00",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Damon Severson",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "2:48",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Brenden Dillon",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 5,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:40",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Erik Cernak",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "0:25",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Frederik Andersen",
+          "pos": "G",
+          "ovr": 86,
+          "gp": 4,
+          "gw": 4,
+          "gaa": 0.78,
+          "svp": 0.941,
+          "sa": 51,
+          "s": 48
+        },
+        {
+          "name": "Carter Hart",
+          "pos": "G",
+          "ovr": 81,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        },
+        {
+          "name": "Jacob Fowler",
+          "pos": "G",
+          "ovr": 80,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "comets": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Jake Guentzel",
+            "Tim Stützle",
+            "Matt Coronato"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Artturi Lehkonen",
+            "Dylan Larkin",
+            "Bryan Rust"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Tyler Bertuzzi",
+            "Logan Cooley",
+            "Jordan Eberle"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "Tyler Seguin",
+            ""
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Cale Makar",
+            "Miro Heiskanen"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Noah Hanifin",
+            "Brett Pesce"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Drew Doughty",
+            "Samuel Girard"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Tim Stützle",
+          "pos": "C",
+          "ovr": 89,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 2,
+          "hits": 3
+        },
+        {
+          "name": "Dylan Larkin",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "3:05",
+          "pim": 7,
+          "hits": 2
+        },
+        {
+          "name": "Logan Cooley",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts_s": 2,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0.667,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Tyler Seguin",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "0:44",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Connor McMichael",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "0:45",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Tomas Hertl",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:19",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Jake Guentzel",
+          "pos": "LW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Artturi Lehkonen",
+          "pos": "LW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:18",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Tyler Bertuzzi",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:43",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Matt Coronato",
+          "pos": "RW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Bryan Rust",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -1,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "3:21",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jordan Eberle",
+          "pos": "RW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 6,
+          "shot_pct": 0,
+          "ppt": "2:11",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Cale Makar",
+          "pos": "D",
+          "ovr": 97,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Miro Heiskanen",
+          "pos": "D",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:16",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Noah Hanifin",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -4,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:11",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Brett Pesce",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:58",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Drew Doughty",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -4,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:45",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Samuel Girard",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:13",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Jake Oettinger",
+          "pos": "G",
+          "ovr": 93,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 2,
+          "svp": 0.927,
+          "sa": 41,
+          "s": 38
+        },
+        {
+          "name": "John Gibson",
+          "pos": "G",
+          "ovr": 86,
+          "gp": 1,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "magic": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Kirill Kaprizov",
+            "Connor McDavid",
+            "Alex DeBrincat"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Artemi Panarin",
+            "Aleksander Barkov",
+            "Jordan Kyrou"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Matias Maccelli",
+            "Martin Necas",
+            "Tyler Toffoli"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "Quinton Byfield",
+            "Owen Tippett"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Adam Fox",
+            "Jaccob Slavin"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "MacKenzie Weegar",
+            "Vladislav Gavrikov"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Darnell Nurse",
+            "Jake Walman"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Connor McDavid",
+          "pos": "C",
+          "ovr": 98,
+          "gp": 4,
+          "g": 2,
+          "a": 2,
+          "pts_s": 4,
+          "plusminus": 2,
+          "shots": 10,
+          "shot_pct": 0.1,
+          "ppt": "6:45",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Aleksander Barkov",
+          "pos": "C",
+          "ovr": 93,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 3,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "4:55",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Martin Necas",
+          "pos": "C",
+          "ovr": 91,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Quinton Byfield",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 2,
+          "a": 2,
+          "pts_s": 4,
+          "plusminus": 3,
+          "shots": 8,
+          "shot_pct": 0.25,
+          "ppt": "1:29",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Pierre-Luc Dubois",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:33",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Kirill Kaprizov",
+          "pos": "LW",
+          "ovr": 95,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "1:28",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Artemi Panarin",
+          "pos": "LW",
+          "ovr": 89,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "3:10",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Matias Maccelli",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:38",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Alex DeBrincat",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 3,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "2:01",
+          "pim": 4,
+          "hits": 5
+        },
+        {
+          "name": "Jordan Kyrou",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "3:34",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Tyler Toffoli",
+          "pos": "RW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 2,
+          "shots": 6,
+          "shot_pct": 0,
+          "ppt": "3:13",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Owen Tippett",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 6,
+          "shot_pct": 0.333,
+          "ppt": "3:49",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Adam Fox",
+          "pos": "D",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jaccob Slavin",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:37",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "MacKenzie Weegar",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "2:17",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Vladislav Gavrikov",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "0:50",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Darnell Nurse",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 4,
+          "pts_s": 4,
+          "plusminus": 3,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:58",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Jake Walman",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "0:41",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Andrei Vasilevskiy",
+          "pos": "G",
+          "ovr": 92,
+          "gp": 4,
+          "gw": 2,
+          "gaa": 1.62,
+          "svp": 0.915,
+          "sa": 58,
+          "s": 53
+        },
+        {
+          "name": "Jordan Binnington",
+          "pos": "G",
+          "ovr": 84,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "notes": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Matthew Boldy",
+            "Robert Thomas",
+            "Matvei Michkov"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Anton Frondell",
+            "John Tavares",
+            "Sam Reinhart"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "",
+            "Mika Zibanejad",
+            "Mark Stone"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "Kent Johnson",
+            "Kirill Marchenko"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "James Beck",
+            "Aaron Ekblad"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Thomas Chabot",
+            "Ivan Provorov"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Cam York",
+            "Nils Lundkvist"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Matvei Michkov",
+          "pos": "RW",
+          "ovr": 93,
+          "gp": 4,
+          "g": 2,
+          "a": 2,
+          "pts_s": 4,
+          "plusminus": 3,
+          "shots": 10,
+          "shot_pct": 0.2,
+          "ppt": "3:53",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Sam Reinhart",
+          "pos": "RW",
+          "ovr": 92,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "3:57",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Mark Stone",
+          "pos": "RW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts_s": 3,
+          "plusminus": 2,
+          "shots": 9,
+          "shot_pct": 0.222,
+          "ppt": "2:13",
+          "pim": 0,
+          "hits": 8
+        },
+        {
+          "name": "Kirill Marchenko",
+          "pos": "RW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Robert Thomas",
+          "pos": "C",
+          "ovr": 91,
+          "gp": 4,
+          "g": 0,
+          "a": 3,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "5:05",
+          "pim": 2,
+          "hits": 7
+        },
+        {
+          "name": "John Tavares",
+          "pos": "C",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 6,
+          "shot_pct": 0,
+          "ppt": "5:16",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Mika Zibanejad",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -3,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:56",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Kent Johnson",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Phillip Danault",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:14",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Chandler Stephenson",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:10",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Matthew Boldy",
+          "pos": "LW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 7,
+          "shot_pct": 0,
+          "ppt": "2:26",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Anton Frondell",
+          "pos": "LW",
+          "ovr": 89,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "3:09",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "James Beck",
+          "pos": "D",
+          "ovr": 89,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Aaron Ekblad",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts_s": 3,
+          "plusminus": 1,
+          "shots": 4,
+          "shot_pct": 0.5,
+          "ppt": "2:03",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Thomas Chabot",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": -1,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "6:01",
+          "pim": 0,
+          "hits": 10
+        },
+        {
+          "name": "Ivan Provorov",
+          "pos": "D",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "1:45",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Cam York",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Nils Lundkvist",
+          "pos": "D",
+          "ovr": 79,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Juuse Saros",
+          "pos": "G",
+          "ovr": 88,
+          "gp": 4,
+          "gw": 2,
+          "gaa": 2.34,
+          "svp": 0.847,
+          "sa": 59,
+          "s": 49
+        },
+        {
+          "name": "Darcy Kuemper",
+          "pos": "G",
+          "ovr": 85,
+          "gp": 1,
+          "gw": 0,
+          "gaa": 2.6,
+          "svp": 0.857,
+          "sa": 7,
+          "s": 6
+        }
+      ]
+    },
+    "ghostpirates": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Gabriel Landeskog",
+            "Vincent Trocheck",
+            "Jesper Bratt"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Zach Hyman",
+            "Callum McCarthy",
+            "Gabe Perreault"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "Nick Paul",
+            "Gabe Vilardi",
+            "Ben Clarke"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "John Carlson",
+            "Morgan Rielly"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Adam Pelech",
+            ""
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "",
+            ""
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Jesper Bratt",
+          "pos": "RW",
+          "ovr": 88,
+          "gp": 4,
+          "g": 2,
+          "a": 2,
+          "pts_s": 4,
+          "plusminus": 2,
+          "shots": 5,
+          "shot_pct": 0.4,
+          "ppt": "6:14",
+          "pim": 1,
+          "hits": 2
+        },
+        {
+          "name": "Gabe Perreault",
+          "pos": "RW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "3:20",
+          "pim": 1,
+          "hits": 5
+        },
+        {
+          "name": "Callum McCarthy",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 4,
+          "shot_pct": 0.5,
+          "ppt": "1:24",
+          "pim": 2,
+          "hits": 2
+        },
+        {
+          "name": "Gabe Vilardi",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "2:00",
+          "pim": 1,
+          "hits": 0
+        },
+        {
+          "name": "Gabriel Landeskog",
+          "pos": "LW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:48",
+          "pim": 6,
+          "hits": 1
+        },
+        {
+          "name": "Zach Hyman",
+          "pos": "LW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "1:22",
+          "pim": 2,
+          "hits": 2
+        },
+        {
+          "name": "Nick Paul",
+          "pos": "LW",
+          "ovr": 82,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:49",
+          "pim": 4,
+          "hits": 2
+        },
+        {
+          "name": "Ben Clarke",
+          "pos": "LW",
+          "ovr": 80,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:32",
+          "pim": 3,
+          "hits": 3
+        },
+        {
+          "name": "Vincent Trocheck",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 6,
+          "shot_pct": 0,
+          "ppt": "2:42",
+          "pim": 1,
+          "hits": 1
+        },
+        {
+          "name": "Matty Beniers",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "0:40",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Benjamin Kindel",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:54",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Josh Doan",
+          "pos": "RW",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:10",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Pavol Regenda",
+          "pos": "LW",
+          "ovr": 78,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "John Carlson",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "2:14",
+          "pim": 1,
+          "hits": 3
+        },
+        {
+          "name": "Morgan Rielly",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 6,
+          "shot_pct": 0,
+          "ppt": "2:26",
+          "pim": 2,
+          "hits": 2
+        },
+        {
+          "name": "Adam Pelech",
+          "pos": "D",
+          "ovr": 83,
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts_s": 3,
+          "plusminus": -2,
+          "shots": 4,
+          "shot_pct": 0,
+          "ppt": "4:12",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Luke Hughes",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:55",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Brandt Clarke",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:54",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Edwin Eltridge",
+          "pos": "C",
+          "ovr": 88,
+          "gp": 4,
+          "g": 3,
+          "a": 2,
+          "pts_s": 5,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "1:09",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Spencer Knight",
+          "pos": "G",
+          "ovr": 83,
+          "gp": 4,
+          "gw": 3,
+          "gaa": 0.99,
+          "svp": 0.941,
+          "sa": 63,
+          "s": 60
+        },
+        {
+          "name": "Joseph Woll",
+          "pos": "G",
+          "ovr": 82,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    },
+    "rams": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Timo Meier",
+            "Auston Matthews",
+            "Travis Konecny"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Trevor Zegras",
+            "Joel Eriksson Ek",
+            "Conor Garland"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "",
+            "Johnathan Norris",
+            ""
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "",
+            "Ryan McLeod",
+            ""
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Moritz Seider",
+            "Kurtis Guhle"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "",
+            "Dylan Mateychuk"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "",
+            ""
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "William Beach",
+          "pos": "LW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts_s": 3,
+          "plusminus": 1,
+          "shots": 5,
+          "shot_pct": 0.4,
+          "ppt": "3:36",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "William Nylander",
+          "pos": "RW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "1:17",
+          "pim": 2,
+          "hits": 0
+        },
+        {
+          "name": "Mason Lohrei",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Travis Konecny",
+          "pos": "RW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": -1,
+          "shots": 11,
+          "shot_pct": 0.091,
+          "ppt": "7:17",
+          "pim": 2,
+          "hits": 7
+        },
+        {
+          "name": "Timo Meier",
+          "pos": "LW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "6:01",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Conor Garland",
+          "pos": "RW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "2:16",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Joel Eriksson Ek",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 2,
+          "a": 1,
+          "pts_s": 3,
+          "plusminus": 2,
+          "shots": 3,
+          "shot_pct": 0.667,
+          "ppt": "3:34",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Auston Matthews",
+          "pos": "C",
+          "ovr": 95,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 3,
+          "shots": 5,
+          "shot_pct": 0.2,
+          "ppt": "6:20",
+          "pim": 0,
+          "hits": 13
+        },
+        {
+          "name": "Ryan McLeod",
+          "pos": "C",
+          "ovr": 82,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:55",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Trevor Zegras",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:23",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Josh Norris",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:28",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Leo Carlsson",
+          "pos": "C",
+          "ovr": 89,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:36",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Moritz Seider",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:19",
+          "pim": 0,
+          "hits": 6
+        },
+        {
+          "name": "Kaiden Guhle",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "6:16",
+          "pim": 0,
+          "hits": 10
+        },
+        {
+          "name": "Denton Mateychuk",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:23",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Zayne Parekh",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "0:38",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Jesper Wallstedt",
+          "pos": "G",
+          "ovr": 87,
+          "gp": 4,
+          "gw": 3,
+          "gaa": 1.61,
+          "svp": 0.932,
+          "sa": 68,
+          "s": 63
+        },
+        {
+          "name": "Anthony Stolarz",
+          "pos": "G",
+          "ovr": 84,
+          "gp": 4,
+          "gw": 0,
+          "gaa": 4.53,
+          "svp": 0.75,
+          "sa": 8,
+          "s": 6
+        }
+      ]
+    },
+    "pirates": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "Quentin Musty",
+            "Elias Pettersson",
+            "Nikita Kucherov"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "Zach Benson",
+            "Jared McCann",
+            "Cole Caufield"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "William Eklund",
+            "Yanni Gourde",
+            "Evander Kane"
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "Dmitri Voronkov",
+            "William Karlsson",
+            "Frank Nazar"
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "Rasmus Dahlin",
+            "Vince Dunn"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "Braden Schneider",
+            "Darren Raddysh"
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "Nikita Zadorov",
+            "Philip Broberg"
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Nikita Kucherov",
+          "pos": "RW",
+          "ovr": 95,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": -4,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "4:43",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Elias Pettersson",
+          "pos": "C",
+          "ovr": 89,
+          "gp": 4,
+          "g": 0,
+          "a": 3,
+          "pts_s": 3,
+          "plusminus": -4,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "3:58",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Quentin Musty",
+          "pos": "LW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts_s": 2,
+          "plusminus": -4,
+          "shots": 5,
+          "shot_pct": 0.4,
+          "ppt": "1:49",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Evander Kane",
+          "pos": "LW",
+          "ovr": 83,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:08",
+          "pim": 2,
+          "hits": 3
+        },
+        {
+          "name": "Yanni Gourde",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:43",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Nikita Zadorov",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -3,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "2:16",
+          "pim": 2,
+          "hits": 6
+        },
+        {
+          "name": "Jared McCann",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 1,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 6,
+          "shot_pct": 0.167,
+          "ppt": "4:27",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Darren Raddysh",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": -2,
+          "shots": 3,
+          "shot_pct": 0.333,
+          "ppt": "2:11",
+          "pim": 2,
+          "hits": 4
+        },
+        {
+          "name": "Vince Dunn",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -4,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "3:00",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Rasmus Dahlin",
+          "pos": "D",
+          "ovr": 93,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "2:44",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Braden Schneider",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:05",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Philip Broberg",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -3,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:36",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Zach Benson",
+          "pos": "LW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 2,
+          "a": 0,
+          "pts_s": 2,
+          "plusminus": -2,
+          "shots": 3,
+          "shot_pct": 0.667,
+          "ppt": "3:02",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "William Eklund",
+          "pos": "LW",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 2,
+          "hits": 0
+        },
+        {
+          "name": "Dmitri Voronkov",
+          "pos": "LW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 0,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "William Karlsson",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:58",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Frank Nazar",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": -1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "3:25",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Marco Kasper",
+          "pos": "C",
+          "ovr": 82,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Cole Caufield",
+          "pos": "RW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "0:00",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Gabriel D'Aigle",
+          "pos": "G",
+          "ovr": 88,
+          "gp": 4,
+          "gw": 0,
+          "gaa": 4.63,
+          "svp": 0.806,
+          "sa": 71,
+          "s": 58
+        },
+        {
+          "name": "Linus Ullmark",
+          "pos": "G",
+          "ovr": 85,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 4.26,
+          "svp": 0.743,
+          "sa": 21,
+          "s": 17
+        }
+      ]
+    },
+    "longhorns": {
+      "lines": [
+        {
+          "label": "Line 1",
+          "players": [
+            "B. Boeser",
+            "A. Kempe",
+            "M. Geekie"
+          ]
+        },
+        {
+          "label": "Line 2",
+          "players": [
+            "F. Forsberg",
+            "L. Draisaitl",
+            "M. Zuccarello"
+          ]
+        },
+        {
+          "label": "Line 3",
+          "players": [
+            "M. McTavish",
+            "",
+            ""
+          ]
+        },
+        {
+          "label": "Line 4",
+          "players": [
+            "A. Wennberg",
+            "",
+            ""
+          ]
+        }
+      ],
+      "dpairs": [
+        {
+          "label": "Pair 1",
+          "players": [
+            "D. Hamilton",
+            "M. Ekholm"
+          ]
+        },
+        {
+          "label": "Pair 2",
+          "players": [
+            "J. Faulk",
+            ""
+          ]
+        },
+        {
+          "label": "Pair 3",
+          "players": [
+            "J. Spurgeon",
+            ""
+          ]
+        }
+      ],
+      "players": [
+        {
+          "name": "Adrian Kempe",
+          "pos": "C",
+          "ovr": 89,
+          "gp": 4,
+          "g": 4,
+          "a": 1,
+          "pts_s": 5,
+          "plusminus": 3,
+          "shots": 9,
+          "shot_pct": 0.444,
+          "ppt": "9:13",
+          "pim": 0,
+          "hits": 5
+        },
+        {
+          "name": "Morgan Geekie",
+          "pos": "C",
+          "ovr": 86,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 2,
+          "shots": 4,
+          "shot_pct": 0.25,
+          "ppt": "1:16",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Dougie Hamilton",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 3,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "3:59",
+          "pim": 0,
+          "hits": 10
+        },
+        {
+          "name": "Mattias Ekholm",
+          "pos": "D",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 3,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "3:17",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Brock Boeser",
+          "pos": "RW",
+          "ovr": 85,
+          "gp": 4,
+          "g": 1,
+          "a": 0,
+          "pts_s": 1,
+          "plusminus": 1,
+          "shots": 1,
+          "shot_pct": 1,
+          "ppt": "0:43",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Mason McTavish",
+          "pos": "C",
+          "ovr": 85,
+          "gp": 4,
+          "g": 0,
+          "a": 3,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 3,
+          "shot_pct": 0,
+          "ppt": "1:12",
+          "pim": 0,
+          "hits": 1
+        },
+        {
+          "name": "Mats Zuccarello",
+          "pos": "RW",
+          "ovr": 87,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": 1,
+          "shots": 2,
+          "shot_pct": 0,
+          "ppt": "6:08",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Filip Forsberg",
+          "pos": "LW",
+          "ovr": 89,
+          "gp": 4,
+          "g": 2,
+          "a": 2,
+          "pts_s": 4,
+          "plusminus": 3,
+          "shots": 12,
+          "shot_pct": 0.167,
+          "ppt": "6:52",
+          "pim": 0,
+          "hits": 9
+        },
+        {
+          "name": "Leon Draisaitl",
+          "pos": "C",
+          "ovr": 97,
+          "gp": 4,
+          "g": 3,
+          "a": 1,
+          "pts_s": 4,
+          "plusminus": 2,
+          "shots": 7,
+          "shot_pct": 0.429,
+          "ppt": "6:33",
+          "pim": 0,
+          "hits": 7
+        },
+        {
+          "name": "Justin Faulk",
+          "pos": "D",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "1:17",
+          "pim": 0,
+          "hits": 3
+        },
+        {
+          "name": "Jared Spurgeon",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": -3,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "0:46",
+          "pim": 0,
+          "hits": 0
+        },
+        {
+          "name": "Alexander Wennberg",
+          "pos": "C",
+          "ovr": 84,
+          "gp": 4,
+          "g": 0,
+          "a": 0,
+          "pts_s": 0,
+          "plusminus": -2,
+          "shots": 5,
+          "shot_pct": 0,
+          "ppt": "4:39",
+          "pim": 0,
+          "hits": 4
+        },
+        {
+          "name": "Devon Toews",
+          "pos": "D",
+          "ovr": 88,
+          "gp": 4,
+          "g": 1,
+          "a": 2,
+          "pts_s": 3,
+          "plusminus": 3,
+          "shots": 2,
+          "shot_pct": 0.5,
+          "ppt": "2:07",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Brady Tkachuk",
+          "pos": "LW",
+          "ovr": 90,
+          "gp": 4,
+          "g": 0,
+          "a": 2,
+          "pts_s": 2,
+          "plusminus": 0,
+          "shots": 0,
+          "shot_pct": 0,
+          "ppt": "1:47",
+          "pim": 0,
+          "hits": 10
+        },
+        {
+          "name": "Rasmus Andersson",
+          "pos": "D",
+          "ovr": 86,
+          "gp": 4,
+          "g": 0,
+          "a": 1,
+          "pts_s": 1,
+          "plusminus": 3,
+          "shots": 1,
+          "shot_pct": 0,
+          "ppt": "3:05",
+          "pim": 0,
+          "hits": 2
+        },
+        {
+          "name": "Ilya Sorokin",
+          "pos": "G",
+          "ovr": 91,
+          "gp": 4,
+          "gw": 1,
+          "gaa": 2.18,
+          "svp": 0.885,
+          "sa": 78,
+          "s": 69
+        },
+        {
+          "name": "Pyotr Kochetkov",
+          "pos": "G",
+          "ovr": 84,
+          "gp": 0,
+          "gw": 0,
+          "gaa": 0,
+          "svp": 0,
+          "sa": 0,
+          "s": 0
+        }
+      ]
+    }
+  }
+}

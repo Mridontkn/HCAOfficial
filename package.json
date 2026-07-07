@@ -1,0 +1,21 @@
+{
+  "name": "hcaweb",
+  "version": "1.0.0",
+  "description": "HCA Hockey Club Association website",
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node data/migrate.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0"
+  }
+}

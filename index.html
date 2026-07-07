@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>HCA — Hockey Club Association</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#0A0E27;--navy-mid:#0F1535;--navy-light:#1A1F3A;--gold:#FFFFFF;--gold-light:#F0F0F0;--text:#FFFFFF;--text-muted:#A0AEC0;--text-dim:#718096;--border:rgba(255,255,255,0.08);--border-light:rgba(255,255,255,0.12);--card:rgba(255,255,255,0.03);--card-hover:rgba(255,255,255,0.06);--accent:#00D9FF;--font-display:'Montserrat',sans-serif;--font-body:'Montserrat',sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0;}html{scroll-behavior:smooth;}
+body{background:var(--navy);color:var(--text);font-family:var(--font-body);font-size:15px;line-height:1.6;min-height:100vh;}
+nav{position:sticky;top:0;z-index:100;background:rgba(15,15,15,0.97);border-bottom:1px solid var(--border-light);backdrop-filter:blur(12px);display:flex;align-items:center;padding:0 1.5rem;height:60px;}
+.nav-logo{font-family:var(--font-display);font-size:1.5rem;font-weight:900;letter-spacing:0.08em;color:#fff;margin-right:2rem;text-transform:uppercase;cursor:pointer;white-space:nowrap;}
+.nav-links{display:flex;gap:0;flex:1;overflow-x:auto;}
+.nav-link{font-family:var(--font-display);font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);padding:0 0.85rem;height:60px;display:flex;align-items:center;cursor:pointer;border-bottom:3px solid transparent;transition:color 0.15s,border-color 0.15s;white-space:nowrap;}
+.nav-link:hover{color:var(--text);}.nav-link.active{color:#fff;border-bottom-color:#fff;}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:0.75rem;flex-shrink:0;padding-left:1rem;}
+.nav-live{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.18);border-radius:4px;padding:4px 10px;font-family:var(--font-display);font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text);cursor:pointer;text-decoration:none;}
+.live-dot{width:7px;height:7px;background:#E74C3C;border-radius:50%;animation:pulse 1.4s infinite;}
+.offline .live-dot{background:#808080;animation:none;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.3;}}
+.page{display:none;animation:fadeIn 0.2s ease;}.page.active{display:block;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+.page-hero{padding:2.5rem 2rem 1.5rem;border-bottom:1px solid var(--border);}
+.page-hero-label{font-family:var(--font-display);font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.4rem;}
+.page-hero-title{font-family:var(--font-display);font-size:2.8rem;font-weight:900;text-transform:uppercase;letter-spacing:0.04em;line-height:1;color:var(--text);}
+.page-hero-sub{color:var(--text-muted);margin-top:0.4rem;font-size:0.88rem;font-weight:300;}
+.home-hero{position:relative;padding:6rem 2rem 4.5rem;text-align:center;overflow:hidden;border-bottom:1px solid var(--border);background:linear-gradient(135deg,rgba(255,255,255,0.08) 0%,rgba(255,255,255,0.02) 100%);}
+.home-hero::before{content:'HCA';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--font-display);font-size:18rem;font-weight:900;color:rgba(255,255,255,0.05);letter-spacing:0.2em;pointer-events:none;white-space:nowrap;z-index:0;}
+.home-hero > *{position:relative;z-index:1;}
+.home-season-badge{display:inline-block;font-family:var(--font-display);font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--text);background:linear-gradient(135deg,rgba(255,255,255,0.15),rgba(255,255,255,0.08));border:1px solid rgba(255,255,255,0.25);padding:8px 16px;border-radius:6px;margin-bottom:1.25rem;backdrop-filter:blur(10px);}
+.home-title{font-family:var(--font-display);font-size:5rem;font-weight:900;text-transform:uppercase;letter-spacing:0.06em;line-height:0.95;color:var(--text);margin-bottom:0.75rem;text-shadow:0 2px 8px rgba(0,0,0,0.3);}
+.home-subtitle{font-size:1rem;color:var(--text-muted);font-weight:300;margin-bottom:2.5rem;letter-spacing:0.04em;}
+.home-ctas{display:flex;gap:1.25rem;justify-content:center;flex-wrap:wrap;}
+.btn-primary{font-family:var(--font-display);font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;background:linear-gradient(135deg,#00D9FF 0%,#00A8CC 100%);color:#000;border:none;padding:12px 32px;border-radius:8px;cursor:pointer;transition:all 0.2s;font-weight:900;box-shadow:0 4px 16px rgba(0,217,255,0.3);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,217,255,0.4);}
+.btn-secondary{font-family:var(--font-display);font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;background:rgba(0,217,255,0.1);color:var(--text);border:1.5px solid rgba(0,217,255,0.3);padding:11px 28px;border-radius:8px;cursor:pointer;transition:all 0.2s;text-decoration:none;display:inline-block;}
+.btn-secondary:hover{border-color:rgba(0,217,255,0.6);background:rgba(0,217,255,0.15);transform:translateY(-2px);}
+.home-panels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;padding:3rem 2rem;background:transparent;border:none;max-width:1200px;margin:0 auto;}
+.home-panel{background:linear-gradient(135deg,rgba(0,217,255,0.08) 0%,rgba(0,217,255,0.02) 100%);padding:2.5rem;cursor:pointer;transition:all 0.3s ease;border:1px solid rgba(0,217,255,0.15);border-radius:16px;backdrop-filter:blur(10px);position:relative;overflow:hidden;}
+.home-panel::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,rgba(255,255,255,0) 0%,rgba(0,217,255,0.05) 100%);opacity:0;transition:opacity 0.3s ease;pointer-events:none;}
+.home-panel:hover{background:linear-gradient(135deg,rgba(0,217,255,0.12) 0%,rgba(0,217,255,0.04) 100%);border-color:rgba(0,217,255,0.25);transform:translateY(-6px);box-shadow:0 12px 32px rgba(0,217,255,0.12);}
+.home-panel:hover::before{opacity:1;}
+.panel-label{font-family:var(--font-display);font-size:0.65rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1rem;padding-bottom:0.75rem;border-bottom:1px solid rgba(255,255,255,0.1);}
+.standings-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:2rem;}
+.conf-title{font-family:var(--font-display);font-size:0.85rem;font-weight:900;text-transform:uppercase;letter-spacing:0.1em;color:var(--text);padding-bottom:0.75rem;border-bottom:1px solid var(--border-light);margin-bottom:0;}
+.standings-table{width:100%;border-collapse:collapse;}
+.standings-table th{font-family:var(--font-display);font-size:0.58rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-dim);padding:9px 7px;text-align:center;border-bottom:1px solid var(--border);}
+.standings-table th:first-child{text-align:left;padding-left:0;}
+.standings-table td{padding:9px 7px;text-align:center;font-size:0.82rem;color:var(--text-muted);border-bottom:1px solid var(--border);}
+.standings-table td:first-child{text-align:left;padding-left:0;}
+.standings-table tr:hover td{background:var(--card);cursor:pointer;}
+.team-cell{display:flex;align-items:center;gap:8px;}
+.team-swatch{width:4px;height:26px;border-radius:2px;flex-shrink:0;}
+.team-rank{font-family:var(--font-display);font-size:0.7rem;font-weight:700;color:var(--text-dim);width:16px;text-align:right;flex-shrink:0;}
+.team-name-cell{font-family:var(--font-display);font-size:0.82rem;font-weight:700;letter-spacing:0.03em;text-transform:uppercase;color:var(--text);}
+.team-city-cell{font-size:0.65rem;color:var(--text-dim);font-weight:400;text-transform:uppercase;letter-spacing:0.04em;}
+.pts-cell{font-weight:700;color:var(--text)!important;}
+.gd-pos{color:#43A047!important;font-weight:700;}
+.gd-neg{color:#E53935!important;font-weight:700;}
+.gd-zero{color:var(--text-muted)!important;}
+.teams-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);}
+.team-card{background:var(--navy);padding:1.4rem;cursor:pointer;transition:background 0.15s;border-left:3px solid transparent;}
+.team-card:hover{background:var(--card);}
+.team-card-name{font-family:var(--font-display);font-size:1rem;font-weight:900;text-transform:uppercase;letter-spacing:0.04em;line-height:1.1;margin-bottom:2px;}
+.team-card-city{font-size:0.7rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.85rem;}
+.team-card-stats{display:flex;gap:1rem;}
+.team-card-stat{font-size:0.7rem;color:var(--text-dim);}
+.team-card-stat strong{display:block;font-family:var(--font-display);font-size:0.9rem;font-weight:700;color:var(--text-muted);}
+.back-btn{font-family:var(--font-display);font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);cursor:pointer;margin-bottom:1.5rem;display:inline-flex;align-items:center;gap:6px;transition:color 0.15s;}
+.back-btn:hover{color:#fff;}
+.roster-hero{display:flex;align-items:flex-end;gap:1.5rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border);}
+.roster-logo{width:72px;height:72px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.6rem;font-weight:900;flex-shrink:0;}
+.roster-team-name{font-family:var(--font-display);font-size:2.6rem;font-weight:900;text-transform:uppercase;letter-spacing:0.04em;line-height:1;}
+.roster-team-city{font-size:0.78rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.1em;}
+.roster-meta{display:flex;gap:2rem;margin-top:0.4rem;flex-wrap:wrap;}
+.roster-meta-item{font-size:0.75rem;color:var(--text-muted);}
+.lines-title{font-family:var(--font-display);font-size:0.6rem;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.85rem;padding-bottom:0.4rem;border-bottom:1px solid var(--border);}
+.line-label{font-family:var(--font-display);font-size:0.58rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-dim);margin-bottom:0.4rem;}
+.line-player{padding:5px 9px;border-left:2px solid var(--border-light);margin-bottom:3px;font-size:0.8rem;color:var(--text-muted);}
+.line-player strong{display:block;font-weight:600;font-size:0.82rem;color:var(--text);}
+.line-player span{font-size:0.65rem;color:var(--text-dim);}
+.roster-table{width:100%;border-collapse:collapse;}
+.roster-table th{font-family:var(--font-display);font-size:0.58rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-dim);padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);}
+.roster-table th.center,.roster-table td.center{text-align:center;}
+.roster-table td{padding:8px 10px;font-size:0.82rem;color:var(--text-muted);border-bottom:1px solid var(--border);}
+.roster-table tr:hover td{background:var(--card);}
+.player-name{font-weight:600;color:var(--text)!important;}
+.pos-badge{font-family:var(--font-display);font-size:0.58rem;font-weight:800;letter-spacing:0.08em;padding:2px 6px;border-radius:3px;background:var(--card);border:1px solid var(--border-light);color:var(--text-muted);}
+.ovr-cell{font-family:var(--font-display);font-weight:700;color:var(--text)!important;}
+.news-wrap{display:grid;grid-template-columns:2fr 1fr;gap:2rem;padding:2rem;}
+.news-card{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:1.4rem;margin-bottom:0.85rem;cursor:pointer;transition:border-color 0.15s,background 0.15s;}
+.news-card:hover{border-color:var(--border-light);background:var(--card-hover);}
+.news-card-tag{font-family:var(--font-display);font-size:0.6rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.4rem;}
+.news-card-title{font-family:var(--font-display);font-size:1.1rem;font-weight:800;text-transform:uppercase;letter-spacing:0.02em;line-height:1.2;color:var(--text);margin-bottom:0.4rem;}
+.news-card-body{font-size:0.8rem;color:var(--text-muted);line-height:1.6;margin-bottom:0.6rem;}
+.news-card-date{font-size:0.7rem;color:var(--text-dim);}
+.trades-wrap{padding:2rem;}
+.empty-state{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:2.5rem;text-align:center;color:var(--text-dim);margin:2rem;}
+.empty-state-title{font-family:var(--font-display);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:0.4rem;color:var(--text-muted);}
+.stats-controls{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;padding:1rem;background:var(--card);border:1px solid var(--border);border-radius:8px;}
+.filter-group{display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;}
+.filter-label{font-family:var(--font-display);font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);margin-right:0.5rem;}
+.filter-btn{font-family:var(--font-display);font-size:0.65rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;background:var(--navy-light);color:var(--text-muted);border:1px solid var(--border-light);padding:6px 10px;border-radius:4px;cursor:pointer;transition:all 0.15s;white-space:nowrap;}
+.filter-btn:hover{border-color:var(--text-muted);}
+.filter-btn.active{background:var(--text);color:var(--navy);border-color:var(--text);font-weight:800;}
+footer{border-top:1px solid var(--border);padding:1.75rem 2rem;display:flex;align-items:center;justify-content:space-between;margin-top:4rem;}
+.footer-logo{font-family:var(--font-display);font-size:0.9rem;font-weight:900;letter-spacing:0.1em;text-transform:uppercase;color:#fff;}
+.footer-text{font-size:0.7rem;color:var(--text-dim);}
+@media(max-width:1000px){.standings-wrap,.home-panels{grid-template-columns:1fr;}.teams-grid{grid-template-columns:repeat(2,1fr);}.news-wrap{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo" onclick="showPage('home')">HCA.</div>
+  <div class="nav-links">
+    <div class="nav-link active" onclick="showPage('home')" id="nav-home">Home</div>
+    <div class="nav-link" onclick="showPage('standings')" id="nav-standings">Standings</div>
+    <div class="nav-link" onclick="showPage('rosters');showTeamsList()" id="nav-rosters">Rosters</div>
+    <div class="nav-link" onclick="showPage('capspace');renderCapSpace()" id="nav-capspace">Cap Space</div>
+    <div class="nav-link" onclick="showPage('news')" id="nav-news">News</div>
+  </div>
+  <div class="nav-right">
+    <a class="nav-live offline" href="https://www.youtube.com/@HCANetwork" target="_blank"><div class="live-dot"></div>Offline</a>
+    <a class="nav-live offline" href="admin.html" style="text-decoration:none;"><div class="live-dot" style="background:#00D9FF;animation:none;"></div>Admin</a>
+  </div>
+</nav>
+
+<div class="page active" id="page-home">
+  <div class="home-hero">
+    <div class="home-season-badge">Season 15 — Regular Season</div>
+    <div class="home-title">Hockey Club<br>Association</div>
+    <div class="home-subtitle">18 Teams &middot; 2 Conferences &middot; 1 Champion &middot; Live on YouTube</div>
+    <div class="home-ctas">
+      <button class="btn-primary" onclick="showPage('standings')">View Standings</button>
+      <a class="btn-secondary" href="https://www.youtube.com/@HCANetwork" target="_blank">Watch on YouTube</a>
+      <button class="btn-secondary" onclick="showPage('rosters');showTeamsList()">All Rosters</button>
+    </div>
+  </div>
+  <div class="home-panels">
+    <div class="home-panel" onclick="showPage('standings')">
+      <div class="panel-label">Eastern Conference</div>
+      <div id="home-east-top" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
+    <div class="home-panel" onclick="showPage('standings')">
+      <div class="panel-label">Western Conference</div>
+      <div id="home-west-top" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
+    <div class="home-panel" onclick="showPage('capspace')">
+      <div class="panel-label">Cap Space</div>
+      <div style="font-family:var(--font-display);font-size:0.9rem;font-weight:800;text-transform:uppercase;letter-spacing:0.03em;color:var(--text);margin-bottom:0.4rem;">View All Teams</div>
+      <div style="font-size:0.78rem;color:var(--text-dim);">Explore cap space and payroll information across the league. <a href="#" onclick="showPage('capspace'); return false;" style="color:var(--text);text-decoration:underline;">Check now</a></div>
+    </div>
+  </div>
+  <div style="padding:2rem;">
+    <div style="font-family:var(--font-display);font-size:0.6rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1rem;">All 18 Franchises</div>
+    <div class="teams-grid" id="home-teams-grid"></div>
+  </div>
+</div>
+
+<div class="page" id="page-standings">
+  <div class="page-hero">
+    <div class="page-hero-label" id="standings-season-label">Season 15</div>
+    <div class="page-hero-title">Standings</div>
+    <div class="page-hero-sub">Current Season</div>
+  </div>
+  <div style="padding:0 2rem 2rem;">
+  </div>
+  <div class="standings-wrap" id="standings-content"></div>
+</div>
+
+
+
+<div class="page" id="page-rosters">
+  <div id="rosters-teams-view">
+    <div class="page-hero">
+      <div class="page-hero-label">Season 15</div>
+      <div class="page-hero-title">Teams &amp; Rosters</div>
+      <div class="page-hero-sub">Select a team to view their full roster and lines</div>
+    </div>
+    <div class="teams-grid" id="rosters-teams-grid"></div>
+  </div>
+  <div id="roster-detail-view" style="display:none;padding:2rem;"></div>
+</div>
+
+<div class="page" id="page-capspace">
+  <div class="page-hero">
+    <div class="page-hero-label">Season 15</div>
+    <div class="page-hero-title">Cap Space</div>
+    <div class="page-hero-sub">Salary cap and team payroll information</div>
+  </div>
+  <div style="padding:2rem;max-width:1200px;margin:0 auto;">
+    <div id="capspace-content" style="display:grid;gap:1.5rem;"></div>
+  </div>
+</div>
+
+<div class="page" id="page-news">
+  <div class="page-hero">
+    <div>
+      <div class="news-card">
+        <div class="news-card-tag">Commissioner Announcement</div>
+        <div class="news-card-title">Season 15 of the HCA is Here</div>
+        <div class="news-card-body">The Hockey Club Association officially launches with 18 franchises across two conferences. All games are played CPU vs CPU in NHL26 and streamed on YouTube at @HCANetwork. Rosters are locked in — it's time to play hockey.</div>
+        <div class="news-card-date">2028–29 Regular Season</div>
+      </div>
+      <div class="news-card">
+        <div class="news-card-tag">League Info</div>
+        <div class="news-card-title">How the HCA Works</div>
+        <div class="news-card-body">Each franchise is owned and managed by a real GM. Trades, signings, and line changes are submitted to the commissioner group and applied in-game. Every game is streamed live on YouTube for everyone to follow along.</div>
+        <div class="news-card-date">2025–26 Pre-Season</div>
+      </div>
+    </div>
+    <div>
+      <div style="font-family:var(--font-display);font-size:0.6rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1rem;">Quick Links</div>
+      <div onclick="showPage('standings')" style="padding:10px 0;border-bottom:1px solid var(--border);font-family:var(--font-display);font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--text-muted);cursor:pointer;">Standings &rarr;</div>
+      <div onclick="showPage('rosters');showTeamsList()" style="padding:10px 0;border-bottom:1px solid var(--border);font-family:var(--font-display);font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--text-muted);cursor:pointer;">Team Rosters &rarr;</div>
+      <div onclick="showPage('capspace');renderCapSpace()" style="padding:10px 0;border-bottom:1px solid var(--border);font-family:var(--font-display);font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--text-muted);cursor:pointer;">Cap Space &rarr;</div>
+      <a href="https://www.youtube.com/@HCANetwork" target="_blank" style="padding:10px 0;display:block;border-bottom:1px solid var(--border);font-family:var(--font-display);font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--text-muted);text-decoration:none;">Watch on YouTube &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">HCA — Hockey Club Association</div>
+  <div class="footer-text">Season 15 &middot; Live on <a href="https://www.youtube.com/@HCANetwork" target="_blank" style="color:#fff;text-decoration:none;">YouTube: @HCANetwork</a></div>
+</footer>
+
+<script>
+// ── STANDINGS from images 10 & 11 ──────────────────────────────────────────
+// Eastern: Toronto(1-1-0,+7), Philadelphia(1-0-0,+1), Florida(1-1-0,0),
+//          NY Legends(0-0-1,-1), Miami(0-0-1,-1), NY Imperials(0-1-1,-4),
+//          Montreal(0-2-0,-2), Quebec(0-1-0,-2), Buffalo(0-1-0,-9)
+// Western: Seattle(2-0-0,+8), St.Louis(2-0-0,+6), Dallas(2-0-0,+5),
+//          Portland(2-0-0,+2), Alberta(1-0-0,+3), LA Magic(1-0-0,+1),
+//          Chicago(1-1-0,-3), San Francisco(0-1-0,-5), Colorado(0-2-0,-6)
+
+// Teams and rosters are now loaded live from the backend (see fetchLiveData() near the
+// bottom of this script). These start empty and get populated on page load; whenever an
+// admin updates stats in /admin.html the site will show the latest data on next load.
+let TEAMS = [];
+
+const SEASONS = {
+  season15: {label:'Season 15', teams: TEAMS}
+};
+
+let ROSTERS = {};
+
+
+
+
+
+
+
+function ovrColor(ovr){
+  if(ovr>=95) return '#F5C518';
+  if(ovr>=90) return '#43A047';
+  return 'var(--text)';
+}
+function gdClass(gd){
+  if(gd>0) return 'gd-pos';
+  if(gd<0) return 'gd-neg';
+  return 'gd-zero';
+}
+function gdStr(gd){
+  if(gd>0) return '+'+gd;
+  return String(gd);
+}
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(n=>n.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  const nav=document.getElementById('nav-'+id);
+  if(nav) nav.classList.add('active');
+  window.scrollTo(0,0);
+}
+function showTeamsList(){
+  document.getElementById('rosters-teams-view').style.display='block';
+  document.getElementById('roster-detail-view').style.display='none';
+}
+function teamCard(t){
+  const gp=t.w+t.l+t.otl;
+  const rec=t.w+'-'+t.l+'-'+t.otl;
+  return '<div class="team-card" style="border-left-color:'+t.color+';" onclick="showPage(\'rosters\');showTeam(\''+t.id+'\')"><div class="team-card-name" style="color:'+t.color+'">'+t.name+'</div><div class="team-card-city">'+t.city+' &middot; '+t.conf+' &middot; OVR '+t.ovr+'</div><div class="team-card-stats"><div class="team-card-stat"><strong>'+rec+'</strong>Record</div><div class="team-card-stat"><strong>'+t.pts+'</strong>PTS</div><div class="team-card-stat"><strong class="'+gdClass(t.gd)+'">'+gdStr(t.gd)+'</strong>GD</div></div></div>';
+}
+function confRow(t){
+  return '<div style="display:flex;align-items:center;gap:8px;"><div style="width:3px;height:16px;background:'+t.color+';border-radius:2px;flex-shrink:0;"></div><span style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:0.03em;">'+t.city+' '+t.name+'</span><span style="margin-left:auto;font-family:var(--font-display);font-size:0.75rem;font-weight:700;color:var(--text-dim);">'+t.pts+' pts</span></div>';
+}
+function renderCapSpace(){
+  const html = TEAMS.map(t => `
+    <div style="display:grid;grid-template-columns:auto 1fr auto;gap:1.5rem;align-items:center;padding:1.5rem;background:linear-gradient(135deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.1);border-radius:10px;">
+      <div style="width:48px;height:48px;background:${t.color}22;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:900;color:${t.color};font-size:1rem;">${t.name.slice(0,2)}</div>
+      <div>
+        <div style="font-family:var(--font-display);font-size:0.95rem;font-weight:800;color:var(--text);">${t.city} ${t.name}</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);margin-top:0.25rem;">${t.conf} Conference</div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-family:var(--font-display);font-size:1.3rem;font-weight:900;color:#39FF99;">TBD</div>
+        <div style="font-size:0.7rem;color:var(--text-dim);margin-top:0.2rem;">Cap Space</div>
+      </div>
+    </div>
+  `).join('');
+  document.getElementById('capspace-content').innerHTML = html;
+}
+
+function renderAll(){
+  const east=TEAMS.filter(t=>t.conf==='East');
+  const west=TEAMS.filter(t=>t.conf==='West');
+  const sortConf=arr=>[...arr].sort((a,b)=>b.pts-a.pts||b.gd-a.gd);
+  const cards=TEAMS.map(teamCard).join('');
+  document.getElementById('home-teams-grid').innerHTML=cards;
+  document.getElementById('rosters-teams-grid').innerHTML=cards;
+  document.getElementById('home-east-top').innerHTML=sortConf(east).map(confRow).join('');
+  document.getElementById('home-west-top').innerHTML=sortConf(west).map(confRow).join('');
+  renderStandings(window.currentSeason || 'season15');
+}
+function renderStandings(seasonId){
+  window.currentSeason = seasonId || window.currentSeason || 'season15';
+  const season = SEASONS[window.currentSeason] || SEASONS['season14'];
+  const teams = season.teams;
+  const sortConf = arr=>[...arr].sort((a,b)=>b.pts-a.pts||b.gd-a.gd);
+  const tbl = teamsArr => {
+    const sorted = sortConf(teamsArr);
+    return '<table class="standings-table"><thead><tr><th>Team</th><th>OVR</th><th>GP</th><th>W</th><th>L</th><th>OTL</th><th>PTS</th><th>GD</th></tr></thead><tbody>'+sorted.map((t,i)=>{
+      const gd = gdStr(t.gd);
+      const gdCl = gdClass(t.gd);
+      const isClickable = t.id && TEAMS.some(team=>team.id===t.id);
+    return '<tr'+(isClickable ? ' onclick="showPage(\'rosters\');showTeam(\''+t.id+'\')"' : '')+'><td><div class="team-cell"><div class="team-swatch" style="background:'+t.color+'"></div><div class="team-rank">'+(i+1)+'</div><div><div class="team-name-cell">'+t.name+'</div><div class="team-city-cell">'+t.city+'</div></div></div></td><td style="font-family:var(--font-display);font-weight:700;color:'+ovrColor(t.ovr)+'">'+t.ovr+'</td><td>'+(t.w+t.l+(t.otl||0))+'</td><td>'+t.w+'</td><td>'+t.l+'</td><td>'+ (t.otl != null ? t.otl : 0) +'</td><td class="pts-cell">'+t.pts+'</td><td class="'+gdCl+'">'+gd+'</td></tr>';
+    }).join('')+'</tbody></table>';
+  };
+  const grouped = teams.reduce((acc,t)=>{ const key=t.conf||'League'; if(!acc[key]) acc[key]=[]; acc[key].push(t); return acc; }, {});
+  const html = Object.keys(grouped).map(conf=>'<div><div class="conf-title">'+conf+'</div>'+tbl(grouped[conf])+'</div>').join('');
+  document.getElementById('standings-content').innerHTML = html;
+  const label = document.getElementById('standings-season-label');
+  if(label) label.textContent = season.label;
+  const select = document.getElementById('standings-season-select');
+  if(select) select.value = window.currentSeason;
+}
+function renderStats(){
+  let posFilter = window.currentPositionFilter || 'all';
+  let statSort = window.currentStatSort || 'points';
+
+  // Collect all players from all teams
+  let allSkaters = [];
+  let allGoalies = [];
+  const teamFilter = window.currentTeamFilter || 'all';
+  
+  TEAMS.forEach(team => {
+    const roster = ROSTERS[team.id] || {players:[]};
+    const skaters = roster.players.filter(p=>p.pos!=='G').map(p => ({...p, team: team}));
+    const goalies = roster.players.filter(p=>p.pos==='G').map(p => ({...p, team: team}));
+    allSkaters = allSkaters.concat(skaters);
+    allGoalies = allGoalies.concat(goalies);
+  });
+  
+  if (teamFilter !== 'all') {
+    allSkaters = allSkaters.filter(p => p.team && p.team.id === teamFilter);
+    allGoalies = allGoalies.filter(p => p.team && p.team.id === teamFilter);
+  }
+  
+  // Apply position filter
+  if (posFilter !== 'all') {
+    allSkaters = allSkaters.filter(p => p.pos === posFilter);
+  }
+  
+  // Apply stat sort
+  allSkaters.sort((a, b) => {
+    let aVal, bVal;
+    switch(statSort){
+      case 'goals':
+        aVal = (a.g || 0);
+        bVal = (b.g || 0);
+        break;
+      case 'assists':
+        aVal = (a.a || 0);
+        bVal = (b.a || 0);
+        break;
+      case 'points':
+        aVal = (a.pts_s != null ? a.pts_s : ((a.g||0) + (a.a||0)));
+        bVal = (b.pts_s != null ? b.pts_s : ((b.g||0) + (b.a||0)));
+        break;
+      case 'plusminus':
+        aVal = (a.plusminus != null ? a.plusminus : 0);
+        bVal = (b.plusminus != null ? b.plusminus : 0);
+        break;
+      case 'hits':
+        aVal = (a.hits != null ? a.hits : 0);
+        bVal = (b.hits != null ? b.hits : 0);
+        break;
+      default:
+        aVal = 0;
+        bVal = 0;
+    }
+    return bVal - aVal;
+  });
+  
+  const skaterRows = allSkaters.map(p=>{
+    const pts = p.pts_s!=null? p.pts_s : ((p.g||0)+(p.a||0));
+    const plus = p.plusminus!=null? p.plusminus : 0;
+    const shots = p.shots!=null? p.shots : 0;
+    const shotPct = p.shot_pct!=null ? (p.shot_pct===1 ? '100.0%' : (Math.round(p.shot_pct*1000)/10)+'%') : '0.0%';
+    const ppt = p.ppt!=null? p.ppt : '00:00';
+    const pim = p.pim!=null? p.pim : 0;
+    const hits = p.hits!=null? p.hits : 0;
+    const teamName = p.team ? p.team.city + ' ' + p.team.name : '';
+    return '<tr><td class="player-name">'+p.name+'<span style="font-size:0.7rem;color:var(--text-dim);display:block;">'+teamName+'</span></td><td class="center">'+p.pos+'</td><td class="center">'+(p.gp||0)+'</td><td class="center">'+(p.g||0)+'</td><td class="center">'+(p.a||0)+'</td><td class="center">'+pts+'</td><td class="center">'+plus+'</td><td class="center">'+shots+'</td><td class="center">'+shotPct+'</td><td class="center">'+ppt+'</td><td class="center">'+pim+'</td><td class="center">'+hits+'</td></tr>';
+  }).join('');
+  
+  allGoalies.sort((a, b) => (b.gaa || 0) - (a.gaa || 0));
+  const goalieRows = allGoalies.map(p=>{
+    const gp = p.gp||0;
+    const sa = p.sa!=null? p.sa : 0;
+    const s = p.s!=null? p.s : 0;
+    const svp = p.svp!=null ? (p.svp===1 ? '1.000' : (p.svp>0 ? '.'+String(Math.round(p.svp*1000)).padStart(3,'0') : '.000')) : '.000';
+    const ga = p.gaa!=null ? p.gaa.toFixed(2) : '0.00';
+    const gaa = p.gaa!=null ? p.gaa.toFixed(2) : '0.00';
+    const pim = p.pim!=null? p.pim : 0;
+    const g = p.g||0;
+    const a = p.a||0;
+    const pts = p.pts_s!=null? p.pts_s : (g+a);
+    const teamName = p.team ? p.team.city + ' ' + p.team.name : '';
+    return '<tr><td class="player-name">'+p.name+'<span style="font-size:0.7rem;color:var(--text-dim);display:block;">'+teamName+'</span></td><td class="center">'+gp+'</td><td class="center">'+sa+'</td><td class="center">'+s+'</td><td class="center">'+svp+'</td><td class="center">'+ga+'</td><td class="center">'+gaa+'</td><td class="center">0</td><td class="center">'+pim+'</td><td class="center">'+g+'</td><td class="center">'+a+'</td><td class="center">'+pts+'</td></tr>';
+  }).join('');
+
+  const allClass = posFilter === 'all' ? 'active' : '';
+  const lwClass = posFilter === 'LW' ? 'active' : '';
+  const cClass = posFilter === 'C' ? 'active' : '';
+  const rwClass = posFilter === 'RW' ? 'active' : '';
+  const dClass = posFilter === 'D' ? 'active' : '';
+  const gClass = posFilter === 'G' ? 'active' : '';
+
+  const pointsClass = statSort === 'points' ? 'active' : '';
+  const goalsClass = statSort === 'goals' ? 'active' : '';
+  const assistsClass = statSort === 'assists' ? 'active' : '';
+  const pmClass = statSort === 'plusminus' ? 'active' : '';
+  const hitsClass = statSort === 'hits' ? 'active' : '';
+
+  const teamOptions = [{id:'all', label:'All Teams'}].concat(TEAMS.map(t=>({id:t.id,label:t.city+' '+t.name})));
+  const teamSelect = '<select onchange="updateTeamFilter(this.value)" style="background:rgba(255,255,255,0.05);color:#000;border:1px solid var(--border-light);border-radius:6px;padding:8px 10px;font-family:var(--font-display);font-size:0.75rem;min-width:180px;cursor:pointer;">'+teamOptions.map(o=>'<option value="'+o.id+'"'+(o.id===teamFilter?' selected':'')+'>'+o.label+'</option>').join('')+'</select>';
+  const selectedTeam = TEAMS.find(t => t.id === teamFilter);
+  const teamHeader = selectedTeam ? '<div style="padding:1rem 1.25rem;margin-bottom:1.5rem;background:var(--card);border:1px solid var(--border);border-radius:12px;display:flex;align-items:center;gap:1rem;"><div style="width:52px;height:52px;border-radius:10px;background:'+selectedTeam.color+'22;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.3rem;font-weight:900;color:'+selectedTeam.color+';">'+selectedTeam.name.slice(0,2).toUpperCase()+'</div><div><div style="font-size:1rem;font-weight:800;color:var(--text);">'+selectedTeam.city+' '+selectedTeam.name+'</div><div style="font-size:0.78rem;color:var(--text-dim);">'+selectedTeam.conf+' Conference · '+selectedTeam.w+'-'+selectedTeam.l+'-'+selectedTeam.otl+' · '+selectedTeam.pts+' PTS · '+gdStr(selectedTeam.gd)+' GD</div></div></div>' : '';
+
+  const statsContent = '<div class="stats-controls">' +
+    '<div class="filter-group">' +
+    '<span class="filter-label">Team:</span>' + teamSelect +
+    '</div>' +
+    '<div class="filter-group">' +
+    '<span class="filter-label">Position:</span>' +
+    '<button class="filter-btn '+allClass+'" onclick="updateStatsFilter(\'all\', null)">All</button>' +
+    '<button class="filter-btn '+lwClass+'" onclick="updateStatsFilter(\'LW\', null)">LW</button>' +
+    '<button class="filter-btn '+cClass+'" onclick="updateStatsFilter(\'C\', null)">C</button>' +
+    '<button class="filter-btn '+rwClass+'" onclick="updateStatsFilter(\'RW\', null)">RW</button>' +
+    '<button class="filter-btn '+dClass+'" onclick="updateStatsFilter(\'D\', null)">D</button>' +
+    '<button class="filter-btn '+gClass+'" onclick="updateStatsFilter(\'G\', null)">G</button>' +
+    '</div>' +
+    '<div class="filter-group">' +
+    '<span class="filter-label">Sort By:</span>' +
+    '<button class="filter-btn '+pointsClass+'" onclick="updateStatsFilter(null, \'points\')">Points</button>' +
+    '<button class="filter-btn '+goalsClass+'" onclick="updateStatsFilter(null, \'goals\')">Goals</button>' +
+    '<button class="filter-btn '+assistsClass+'" onclick="updateStatsFilter(null, \'assists\')">Assists</button>' +
+    '<button class="filter-btn '+pmClass+'" onclick="updateStatsFilter(null, \'plusminus\')">+/-</button>' +
+    '<button class="filter-btn '+hitsClass+'" onclick="updateStatsFilter(null, \'hits\')">Hits</button>' +
+    '</div>' +
+    '</div>' + teamHeader +
+    '<div style="background:linear-gradient(135deg,rgba(255,255,255,0.06),rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.12);border-radius:10px;overflow:hidden;">' +
+    '<div style="padding:1.5rem 2rem;background:rgba(255,255,255,0.08);font-family:var(--font-display);font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--text);font-size:0.95rem;">League Leaders — Skaters</div>' +
+    '<div style="padding:1.5rem;overflow-x:auto;">' +
+    '<table class="roster-table" style="min-width:100%;"><thead><tr><th>Player</th><th class="center">POS</th><th class="center">GP</th><th class="center">G</th><th class="center">A</th><th class="center">PTS</th><th class="center">+/-</th><th class="center">S</th><th class="center">S%</th><th class="center">PPT</th><th class="center">PIM</th><th class="center">HITS</th></tr></thead><tbody>'+skaterRows+'</tbody></table></div>' +
+    '</div>' +
+    '<div style="background:linear-gradient(135deg,rgba(255,255,255,0.06),rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.12);border-radius:10px;overflow:hidden;margin-top:1.75rem;">' +
+    '<div style="padding:1.5rem 2rem;background:rgba(255,255,255,0.08);font-family:var(--font-display);font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--text);font-size:0.95rem;">League Leaders — Goalies</div>' +
+    '<div style="padding:1.5rem;overflow-x:auto;">' +
+    '<table class="roster-table" style="min-width:100%;"><thead><tr><th>Player</th><th class="center">GP</th><th class="center">SA</th><th class="center">S</th><th class="center">SV%</th><th class="center">GA</th><th class="center">GAA</th><th class="center">ENG</th><th class="center">PIM</th><th class="center">G</th><th class="center">A</th><th class="center">PTS</th></tr></thead><tbody>'+goalieRows+'</tbody></table></div>' +
+    '</div>';
+
+  document.getElementById('stats-content').innerHTML = statsContent;
+}
+function updateStatsFilter(position, stat){
+  if(position !== null){
+    window.currentPositionFilter = position;
+  }
+  if(stat !== null){
+    window.currentStatSort = stat;
+  }
+  renderStats();
+}
+function updateTeamFilter(team){
+  window.currentTeamFilter = team;
+  renderStats();
+}
+function updateSeason(seasonId){
+  window.currentSeason = seasonId;
+  renderStandings(seasonId);
+}
+function showTeam(id){
+  const t=TEAMS.find(x=>x.id===id);
+  const r=ROSTERS[id]||{lines:[],dpairs:[],players:[],note:'Roster coming soon'};
+  const lineGrid=(groups,title,cols)=>{
+    if(!groups||!groups.length) return '';
+    return '<div style="margin-bottom:2rem;"><div class="lines-title">'+title+'</div><div style="display:grid;grid-template-columns:repeat('+cols+',1fr);gap:0.85rem;">'+groups.map(g=>'<div><div class="line-label">'+g.label+'</div>'+g.players.filter(p=>p).map(p=>'<div class="line-player"><strong>'+p+'</strong></div>').join('')+'</div>').join('')+'</div></div>';
+  };
+  const rosterSection=r.players&&r.players.length
+    ?'<div style="margin-bottom:2rem;"><div class="lines-title">Full Roster</div><table class="roster-table"><thead><tr><th>Player</th><th class="center">POS</th><th class="center">OVR</th><th class="center">GP</th><th class="center">G</th><th class="center">A</th><th class="center">PTS</th><th class="center">+/-</th><th class="center">S</th><th class="center">HITS</th></tr></thead><tbody>'+r.players.map(p=>{
+      const isG=p.pos==='G';
+      const gp=p.gp||0;
+      let statCols;
+      if(isG){
+        const gaa=(gp>0&&p.gaa!=null)?p.gaa.toFixed(2):'—';
+        const svp=(gp>0&&p.svp!=null&&p.svp>0)?(p.svp===1?'1.000':'.'+String(Math.round(p.svp*1000)).padStart(3,'0')):'—';
+        const sa=p.sa!=null?p.sa:0;
+        statCols='<td class="center" style="color:var(--text-dim);">'+gp+'</td><td class="center" style="color:var(--text-dim);" colspan="2">GAA: '+gaa+'</td><td class="center" style="color:var(--text-dim);" colspan="2">SV%: '+svp+'</td><td class="center" style="color:var(--text-dim);">'+sa+' SA</td><td class="center">—</td>';
+      } else {
+        const g=p.g||0; const a=p.a||0; const pts=(p.pts_s!=null?p.pts_s:g+a);
+        const pm=p.plusminus!=null?p.plusminus:'—';
+        const shots=p.shots!=null?p.shots:0;
+        const hits=p.hits!=null?p.hits:0;
+        statCols='<td class="center" style="color:var(--text-dim);">'+gp+'</td><td class="center" style="color:var(--text-dim);">'+g+'</td><td class="center" style="color:var(--text-dim);">'+a+'</td><td class="center" style="font-weight:700;color:var(--text);">'+pts+'</td><td class="center" style="color:var(--text-dim);">'+pm+'</td><td class="center" style="color:var(--text-dim);">'+shots+'</td><td class="center" style="color:var(--text-dim);">'+hits+'</td>';
+      }
+      return '<tr><td class="player-name">'+p.name+'</td><td class="center"><span class="pos-badge">'+p.pos+'</span></td><td class="center" style="font-family:var(--font-display);font-weight:700;color:'+ovrColor(p.ovr)+'">'+(p.ovr>0?p.ovr:'—')+'</td>'+statCols+'</tr>';
+    }).join('')+'</tbody></table></div>'
+    :'<div class="empty-state"><div class="empty-state-title">'+(r.note||'Roster Coming Soon')+'</div></div>';
+  const abbr=t.name.replace('Ghost ','').slice(0,2).toUpperCase();
+  document.getElementById('roster-detail-view').innerHTML='<div class="back-btn" onclick="showTeamsList()">← All Teams</div><div class="roster-hero"><div class="roster-logo" style="background:'+t.color+'22;color:'+t.color+';">'+abbr+'</div><div><div class="roster-team-city">'+t.city+'</div><div class="roster-team-name" style="color:'+t.color+'">'+t.name+'</div><div class="roster-meta"><div class="roster-meta-item">'+t.w+'-'+t.l+'-'+t.otl+' &middot; '+t.pts+' PTS &middot; <span class="'+gdClass(t.gd)+'">'+gdStr(t.gd)+' GD</span></div><div class="roster-meta-item">'+t.conf+' Conference</div><div class="roster-meta-item">Team OVR: <span style="font-weight:700;color:'+ovrColor(t.ovr)+'">'+t.ovr+'</span></div></div></div></div>'+lineGrid(r.lines,'Forward Lines',4)+lineGrid(r.dpairs,'Defensive Pairings',3)+rosterSection;
+  document.getElementById('rosters-teams-view').style.display='none';
+  document.getElementById('roster-detail-view').style.display='block';
+}
+async function fetchLiveData(){
+  try{
+    const [teamsRes, rostersRes] = await Promise.all([
+      fetch('/api/teams').then(r=>r.json()),
+      fetch('/api/rosters').then(r=>r.json())
+    ]);
+    TEAMS.push(...teamsRes.teams);
+    Object.assign(ROSTERS, rostersRes);
+  }catch(e){
+    console.error('Failed to load live stats from backend:', e);
+  }
+  renderAll();
+}
+fetchLiveData();
+</script>
+</body>
+</html>
